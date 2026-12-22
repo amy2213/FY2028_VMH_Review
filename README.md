@@ -2,7 +2,7 @@
 
 **Working guide for discussion · Proposed workflow · Not official Texas Veterans Commission policy**
 
-[Start the review](#review-in-five-steps) · [Examples](#practice-cases) · [Questions for Noah](RFI.md) · [Record a decision](RFI.md#decision-record)
+[Start the review](#review-in-five-steps) · [Examples](#practice-cases) · [Questions for Noah](RFI.md) · [Shared decision log](DECISIONS.md) · [Record a decision](DECISIONS.md#decision-template)
 
 ## Before sending a discrepancy email
 
@@ -92,4 +92,4 @@ Use the [TVC Grantseekers page](https://tvc.texas.gov/grants/grantseekers/) to l
 
 The workbook conventions and screenshot handling described here are workflow guidance. See the [RFI register](RFI.md) for outstanding interpretations.
 
-**Public repository.** Use only fictional examples here. Keep applications, credentials, screenshots, correspondence and case-specific notes in authorized systems.
+**Privacy.** Use only fictional examples here. Keep applications, credentials, screenshots, correspondence and case-specific notes in authorized systems.
