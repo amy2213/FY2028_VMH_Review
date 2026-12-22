@@ -15,15 +15,17 @@ These entries summarize previously reported guidance. No new team-wide decision 
 
 ## Open decisions
 
+Follow the [meeting agenda](RFI.md#start-the-meeting-here) for the three decisions. The register below keeps the original RFI numbering.
+
 | RFI | Decision needed | Status |
 |---|---|---|
-| [01](RFI.md#rfi-01) | How do explicit future hires affect AC, AD, AE, AM and Risk 8? | Scope and coding open |
+| [01](RFI.md#rfi-01) | Confirm workbook codes for TBH-only and mixed staffing. | Scope and coding open |
 | [02](RFI.md#rfi-02) | When do unnamed staff or purchased services require a provider roster or applicant contact? | Open |
-| [03](RFI.md#rfi-03) | When do extra credentials require reconciliation or contact? | Open |
+| [03](RFI.md#rfi-03) | When do extra files materially affect qualification coverage or warrant contact? | Open |
 | [04](RFI.md#rfi-04) | Which qualifications and team arrangements satisfy each experiential modality? | Open |
-| [05](RFI.md#rfi-05) | How should reviewers handle unverifiable credentials, multiple results and nonstandard documents? | Coding and follow-up open |
+| [05](RFI.md#rfi-05) | Confirm downstream coding, verification exceptions and mixed AE results. | Coding and follow-up open |
 | [06](RFI.md#rfi-06) | Which submissions count for the 50% test and which date controls validity? | Open |
-| [07](RFI.md#rfi-07) | Which duties count as mental health service delivery and require proof? | Open |
+| [07](RFI.md#rfi-07) | Clarify mixed duties, supervisor counting and assessment evidence. | Open |
 | [08](RFI.md#rfi-08) | When may staff clarify, when must they notify, and how do we handle similar earlier reviews? | Open |
 
 ## How to use this log
