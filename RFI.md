@@ -10,7 +10,7 @@
 
 | Priority | Question | Status |
 |---|---|---|
-| [01](#rfi-01) | Explicit TBH and no individual provider | Email direction received for one example. Coding open. |
+| [01](#rfi-01) | Counting explicitly budgeted TBH providers | Email direction received for one example. Coding open. |
 | [02](#rfi-02) | Generic service titles and unnamed contractors | Open |
 | [03](#rfi-03) | Extra credentials and rotating coverage | Open |
 | [04](#rfi-04) | Experiential therapy qualifications | Open |
@@ -21,22 +21,28 @@
 
 ## RFI 01
 
-### One counselor is TBH and there are no credentials
+### How should we count providers explicitly listed as to be hired (TBH)?
 
-**My question for Noah** — In the example we discussed, a county listed one counselor as to be hired and submitted no credentials. I understand that I should not have sent a discrepancy email for that circumstance. Can we use that same approach whenever an explicitly unfilled role has no assigned provider anywhere else in the application?
+**Direction received** — In the county example, the only counselor was listed as TBH and no credentials were submitted. Noah advised that a discrepancy email was unnecessary in that case. The proposed entries below are awaiting confirmation.
 
-**What I still need to record**
+**My question for Noah** — Should AC capture the total number of mental health providers the application clearly proposes, including future hires, regardless of whether credentials were submitted? If the budget clearly says the organization will hire three counselors, I would enter **3 in AC**. Should we assess AD only for individuals whose credentials are currently required and document the unnamed salary positions under BA?
 
-- For a TBH-only application, should AC be **0**, **?** or **N/A**? What should AD, AE and AM show?
-- For two assigned therapists with complete proof and one TBH, should AC be **2**, with the vacancy tracked separately?
-- If an applicant lists a counselor only as TBH, should we document #8 when it is grant-funded salary and make no credential request for that position?
-- What language should we use if the narrative says someone is already delivering the service, despite the TBH line?
+| Proposed staffing | AC | AD | AE | AM | BA · Risk #8 |
+|---|---:|---|---|---|---|
+| One TBH counselor | 1 | N/A | N/A | N/A | TRUE |
+| Three TBH counselors | 3 | N/A | N/A | N/A | TRUE |
+| Two named counselors and one TBH. Both required credentials submitted and verified current | 3 | Yes | Current | FALSE | TRUE |
+| Two named counselors and one TBH. One required credential missing | 3 | No | Record actual lookup results | Pending review | TRUE |
 
-**Suggested note for discussion** — “One grant-funded counselor position is marked TBH. No individual is identified for that role elsewhere. No credential request based on the vacancy alone. Salary staffing risk evaluated separately.”
+These examples assume grant-funded salary positions, explicit TBH designations and no conflicting assignments elsewhere in the application. The last row describes follow-up work in AE and AM, not new workbook response options. In that example, address the missing proof for the named provider separately from the vacancy.
 
-**Decision boundary** — The direction reported for this example concerns the email. It does not settle the codes, establish a county-wide exemption or authorize assuming every unnamed position is vacant.
+**Please confirm** whether these entries apply across applicant types and VMH modalities. Should we reserve **?** for an indeterminate proposed headcount and **N/A** for cases where AC does not apply? How should we handle a TBH line if the narrative identifies someone already performing that role?
 
-*References — RFA §§4.14(g)–(h), 5.5(a), 5.5(f) and Table B #8.*
+**Suggested reviewer note** — “The budget proposes three counselors, all marked TBH. AC = 3. No individuals are assigned elsewhere in the application. No credential request based solely on these vacancies. Risk #8 recorded once.”
+
+**Counting boundary** — A proposed provider can count in AC without creating a current credential obligation in AD. Do not automatically use AC as the AM denominator. See [RFI 06](#rfi-06). For unnamed roles without an explicit TBH designation, see [RFI 02](#rfi-02).
+
+*References — FY28 RFA §§4.14(g)–(h), 5.5(a), 5.5(f), Table B #8 and Annex B, Appendix 3.*
 
 ## RFI 02
 
