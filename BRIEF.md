@@ -1,29 +1,33 @@
-# FY28 VMH | Eight decisions for consistent reviews
+# FY28 | Three decisions for consistent VMH reviews
 
-**Discussion draft** · Start with staffing, then credential evidence, then applicant contact. Open the numbered RFIs only when more detail is needed.
+**Discussion draft** · I want to make sure we treat similar applications the same way. When the file is unclear, should we document what we know, flag the staffing risk separately and check internally before contacting the applicant?
 
-## Who is providing services?
+## 1. When does missing information warrant a notice?
 
-**[01 · Future hires](RFI.md#rfi-01)** — The budget lists three counselors to be hired. Do we enter 3 in AC and mark credential checks N/A until individuals are assigned?
+In the county example, the only counselor was listed as “to be hired” (TBH). No credential email was needed. What if the budget says only “counselor,” with no name, hiring status or license?
 
-**[02 · Unnamed providers](RFI.md#rfi-02)** — A contract lists 300 counseling sessions but no providers. When is “?” enough in AC, and when should we ask who will deliver care?
+**Decision needed** — What evidence triggers the five-business-day notice? When should we record Risk 8 for an unnamed salary position and seek guidance instead?
 
-**[03 · Extra credentials](RFI.md#rfi-03)** — Three budgeted therapists have matching certificates. Can we close the check if two extra licenses have no link to the project?
+RFA §§4.14(g), 5.5 and Table B #8 · [RFI 01](RFI.md#rfi-01) · [RFI 02](RFI.md#rfi-02) · [RFI 08](RFI.md#rfi-08)
 
-## What evidence counts?
+## 2. What qualifies an experiential therapy provider?
 
-**[04 · Therapy qualifications](RFI.md#rfi-04)** — Does a counselor’s license alone qualify someone to deliver recreation therapy? Which certifications do we accept for each modality?
+A licensed professional counselor (LPC) is assigned to deliver recreation therapy. The LPC license is current. Appendix 3 gives general licensing language on page 3 and lists certified recreation therapists on pages 4–5.
 
-**[05 · Proof and verification](RFI.md#rfi-05)** — A screenshot alone does not meet the document requirement. How do we record a current lookup, a failed search or an unfamiliar issuer?
+**Decision needed** — Does the LPC license alone satisfy this assignment? If additional proof is required, what certification should we request and who decides equivalency?
 
-**[06 · The 50% threshold](RFI.md#rfi-06)** — One of three credentials held by two providers is invalid. Do we count credentials or people? Which records and dates control AM?
+Annex B, Appendix 3, pp. 3–6 · [RFI 03](RFI.md#rfi-03) · [RFI 04](RFI.md#rfi-04) · [RFI 05](RFI.md#rfi-05) · [RFI 07](RFI.md#rfi-07)
 
-## When should we act?
+## 3. How should we calculate the 50% threshold in AM?
 
-**[07 · Team roles](RFI.md#rfi-07)** — Who counts as a provider when one person collects a screening form and another interprets it? How do we treat supervisors and support staff?
+Two providers submit three credentials. One provider has a current license covering the work and an expired credential. Counting documents gives 1 of 3 (33%). Counting that person as invalid gives 1 of 2 (50%).
 
-**[08 · Fair applicant contact](RFI.md#rfi-08)** — When do we document, escalate or formally notify? Which contact starts the five-business-day window, and how do we handle similar earlier cases?
+**Decision needed** — Do we count people or applicable credentials? Which records and dates count, and what do we enter when there is nothing to count?
 
-**Close the meeting** — Record each agreed answer, its scope and effective date in the [decision log](DECISIONS.md). Assign an owner and follow-up date for open questions.
+RFA §5.5(f), p. 15 · [RFI 06](RFI.md#rfi-06)
 
-AC = proposed provider count. AM = invalid credential threshold. See the [review guide](README.md) for the full workflow.
+## Before we close
+
+Record the agreed rule, workbook entries and exceptions. For anything still open, agree on who will follow up and when.
+
+[Shared decision log](DECISIONS.md) · [Review guide](README.md)
