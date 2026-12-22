@@ -4,6 +4,10 @@
 
 [Meeting brief](BRIEF.md) · [Start the review](#review-in-five-steps) · [Examples](#practice-cases) · [Review questions](RFI.md) · [Shared decision log](DECISIONS.md) · [Record a decision](DECISIONS.md#decision-template)
 
+## Three decisions still under review
+
+Use the [meeting agenda](RFI.md#start-the-meeting-here) to check when to contact an applicant (01, 02, 03, 08), what establishes provider qualifications (04, 05, 07) and how to count invalid credentials (06). The RFI register separates governing requirements, workbook instructions, open questions, proposed actions and management decisions.
+
 ## Before sending a discrepancy email
 
 **Who is providing the service, what proof is required for that person, and what exactly is missing?** If the only fact is that a position is explicitly marked **to be hired (TBH)**, first check whether the application identifies anyone else delivering that work. Separate a staffing risk from a missing document.
@@ -75,7 +79,7 @@ These examples are fictional. Suggested actions remain subject to applicable gui
 | One county counselor budgeted as TBH, no other provider identified | “The only counselor line is marked TBH. No individual is assigned elsewhere. No credential request based solely on this vacancy. Review Table B #8 if grant-funded salary.” Local government status alone does not waive §4.14(g). |
 | Two assigned counselors and one TBH. One counselor has no license document | Identify the missing document for the assigned counselor only. Evaluate the vacancy separately. |
 | Three named therapists. Two certificates and one database screenshot | AC = 3, AD = No. Independently verify AE. Identify the certificate needed for the third person. |
-| Five recreation certificates and three funded positions | Five confirmed rotating providers gives AC = 5. Three confirmed providers and two unrelated files gives AC = 3. If unresolved, use ? and document the staffing question. |
+| Five recreation certificates and three funded positions | Proposed under RFI 03 — AC = 5 for five confirmed rotating providers or 3 for three confirmed providers plus two unrelated files. Document any uncertainty that affects coverage. |
 | Recreation therapy assigned to a person with only an LPC license on file | Document missing evidence of the recreation therapy qualification. Do not label the LPC invalid based on that mismatch. |
 | One unnamed agency contract | Identify who delivers services. Check #12. A contract alone does not establish #8. |
 | One verified invalid credential out of two confirmed countable submissions | 1 ÷ 2 = 50%. Refer under §5.5(f) after checking the dates and counting basis. |
