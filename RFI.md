@@ -1,6 +1,6 @@
-# FY28 VMH | Questions for Noah
+# FY28 VMH | Review questions
 
-[Return to the review guide](README.md) · [Shared decision log](DECISIONS.md) · [Add a question](#new-question)
+[Meeting brief](BRIEF.md) · [Return to the review guide](README.md) · [Shared decision log](DECISIONS.md) · [Add a question](#new-question)
 
 **RFI means request for information.** These questions are for internal discussion. An open question here is not an applicant deficiency. Use fictional examples and keep case material in the authorized system.
 
@@ -23,9 +23,9 @@
 
 ### How should we count providers explicitly listed as to be hired (TBH)?
 
-**Direction received** — In the county example, the only counselor was listed as TBH and no credentials were submitted. Noah advised that a discrepancy email was unnecessary in that case. The proposed entries below are awaiting confirmation.
+**Direction received** — In the county example, the only counselor was listed as TBH and no credentials were submitted. The guidance for that example was that no discrepancy email was needed. The proposed entries below are awaiting confirmation.
 
-**My question for Noah** — Should AC capture the total number of mental health providers the application clearly proposes, including future hires, regardless of whether credentials were submitted? If the budget clearly says the organization will hire three counselors, I would enter **3 in AC**. Should we assess AD only for individuals whose credentials are currently required and document the unnamed salary positions under BA?
+**Question for discussion** — Should AC capture the total number of mental health providers the application clearly proposes, including future hires, regardless of whether credentials were submitted? If the budget clearly says the organization will hire three counselors, I would enter **3 in AC**. Should we assess AD only for individuals whose credentials are currently required and document the unnamed salary positions under BA?
 
 | Proposed staffing | AC | AD | AE | AM | BA · Risk #8 |
 |---|---:|---|---|---|---|
@@ -76,7 +76,7 @@ These examples assume grant-funded salary positions, explicit TBH designations a
 | BF · Risk #13 | Check other budget categories for similar services. |
 | BG · Risk #14 | Document whether the service or cost is actually unclear and why significant revisions would be needed. |
 
-**Questions for Noah**
+**Questions**
 
 1. Is AC = **?** sufficient, or should the reviewer request a provider count?
 2. Does AD = **No** apply when no credentials are included and no individual is identified? How should we record AE and AM?
@@ -93,7 +93,7 @@ These examples assume grant-funded salary positions, explicit TBH designations a
 
 ### Five credentials for three recreation therapy positions
 
-**Decision requested from Noah** — What evidence establishes that the proposed providers are covered? When do extra files justify asking the applicant for clarification? All examples are fictional. The proposed entries below are open for confirmation.
+**Decision requested** — What evidence establishes that the proposed providers are covered? When do extra files justify asking the applicant for clarification? All examples are fictional. The proposed entries below are open for confirmation.
 
 #### A. Five current recreation therapy certifications
 
@@ -134,7 +134,7 @@ Evaluate Table B #8 independently if these are unnamed grant-funded salary posit
 | Applicable credential confirmed expired or revoked at the relevant date | Document the status and date. Evaluate under §5.5(f) using the confirmed counting rule. |
 | An assigned recreation therapist supplies only a current LPC license | Record the qualification evidence gap. The mismatch alone does not establish an invalid LPC license. See [RFI 04](#rfi-04). |
 
-**Additional decisions for Noah**
+**Additional decisions**
 
 1. Is a discrepancy notice ever warranted solely because five credentials were submitted for three positions? What evidence would change the answer?
 2. How should reviewers treat relief staff, volunteers and providers funded elsewhere who actually deliver therapy?
@@ -147,7 +147,7 @@ Evaluate Table B #8 independently if these are unnamed grant-funded salary posit
 
 ### Can a clinical license alone satisfy experiential therapy provider requirements?
 
-**Open — interpretation requested from Noah.** When a proposal assigns a licensed counselor to provide experiential therapy, what evidence should reviewers accept for that specific duty?
+**Open — interpretation requested.** When a proposal assigns a licensed counselor to provide experiential therapy, what evidence should reviewers accept for that specific duty?
 
 #### How the FY28 provisions fit together
 
@@ -160,7 +160,7 @@ Evaluate Table B #8 independently if these are unnamed grant-funded salary posit
 
 The reviewed provisions do not expressly say that a clinical license substitutes for a listed specialty certification or provide an exhaustive issuer list. Check current written FY28 Q&A and amendments before adopting an interpretation.
 
-#### Questions for Noah
+#### Questions
 
 1. Does the general wording on p. 3 allow a Texas-licensed mental health professional to independently administer experiential therapy without the corresponding certification?
 2. Do the specific requirements on pp. 4–6 require the corresponding certification regardless of clinical licensure? Does the answer differ by modality?
@@ -183,7 +183,7 @@ Identify who actually administers each therapy and compare their duties with the
 
 ### Credential documentation and verification standards
 
-**Decision requested from Noah** — What evidence is sufficient for each situation below? For each answer, please specify what to enter in AD (document submission) and AE (independent verification), what to retain in the review note, and whether to contact the applicant, refer internally or close the check. Use [RFI 06](#rfi-06) to settle which items enter AM.
+**Decision requested** — What evidence is sufficient for each situation below? For each answer, please specify what to enter in AD (document submission) and AE (independent verification), what to retain in the review note, and whether to contact the applicant, refer internally or close the check. Use [RFI 06](#rfi-06) to settle which items enter AM.
 
 These six situations reflect issues encountered during screening. The examples omit applicant details. The screenshot rule is existing team guidance. Other coding suggestions are pending confirmation.
 
@@ -239,9 +239,9 @@ Appendix 3, printed p. 3, refers to Texas practice authority. Consider separatel
 
 ### How should reviewers calculate the 50% invalid credential threshold in AM?
 
-**Open for Noah’s decision.** FY28 RFA §5.5(f) sets the threshold at 50% or more. The method below is a proposal for discussion. We have not established how reviewers currently calculate AM. Keep automation in demonstration mode until the counting rules are confirmed.
+**Open for a decision.** FY28 RFA §5.5(f) sets the threshold at 50% or more. The method below is a proposal for discussion. We have not established how reviewers currently calculate AM. Keep automation in demonstration mode until the counting rules are confirmed.
 
-#### Five decisions for Noah
+#### Five decisions
 
 1. **Counting unit.** Do we count individual providers or distinct applicable credentials? If one provider has both a valid and an expired credential, does a valid credential covering the duty affect the result?
 2. **Inclusion.** Which items in the table belong in the denominator? Which also count as invalid in the numerator?
@@ -289,7 +289,7 @@ These comparisons illustrate the effect of different assumptions. They do not es
 
 ### Who counts when a team delivers mental health services?
 
-**Open for Noah’s direction.** When a budget line says “assessments,” what evidence establishes the purpose, who performs the work and whether a credential is required at application? Please confirm the proposed distinctions below before reviewers use them to make findings.
+**Open for direction.** When a budget line says “assessments,” what evidence establishes the purpose, who performs the work and whether a credential is required at application? Please confirm the proposed distinctions below before reviewers use them to make findings.
 
 #### 07A — Intake, screening and assessment
 
@@ -334,7 +334,7 @@ These are discussion positions. AC measures proposed people under [RFI 01](#rfi-
 
 **Supervision example** — Three associates accruing clinical hours and one supervisor who only supervises could mean AC = 3 and four required credential documents, assuming one per person. If the supervisor also treats clients, proposed AC = 4. Confirm whether supervisor-only documentation enters AM.
 
-#### Decisions requested from Noah
+#### Decisions requested
 
 1. Which activities qualify someone as a mental health provider? Where is the line between distributing, scoring, interpreting and acting on a screening tool?
 2. What evidence distinguishes program-fit evaluation from a clinical assessment, particularly when the same encounter serves both purposes?
@@ -350,7 +350,7 @@ These are discussion positions. AC measures proposed people under [RFI 01](#rfi-
 
 ### When should reviewers document, escalate or contact an applicant?
 
-**Open for Noah’s direction.** How do we give applicants with materially similar deficiencies the same opportunity to respond while allowing reviewers to account for differences in the evidence?
+**Open for direction.** How do we give applicants with materially similar deficiencies the same opportunity to respond while allowing reviewers to account for differences in the evidence?
 
 **Governing baseline** — Under FY28 RFA §5.5, TVC contacts applicants about identified deficiencies that could render an application ineligible and provides five business days from notification to respond and resolve them. Under §5.2, the Executive Director makes the final ineligibility determination. The proposed workflow below does not create a separate remedy period or authorize informal corrections.
 
@@ -371,13 +371,13 @@ These are discussion positions. AC measures proposed people under [RFI 01](#rfi-
 | Seek clarification only if authorized | A fact remains unclear after reviewing the application, and the approved process permits a question. | A DCS counseling line gives session totals but no staffing details. Confirm the authorized channel and timing before contact. |
 | Use the formal deficiency process | A specific deficiency could render the application ineligible. | An identified provider lacks required proof, including a screenshot in place of the required credential. Cite the requirement, identify the missing item and follow §5.5. |
 
-**Case boundary** — In the example discussed with Noah, one explicitly TBH counselor did not warrant a credential email. Record the staffing facts and assess Risk #8 separately. Do not generalize that result to unnamed roles without evidence of vacancy. See [RFI 01](#rfi-01) and [RFI 02](#rfi-02).
+**Case boundary** — In the example previously discussed, one explicitly TBH counselor did not warrant a credential email. Record the staffing facts and assess Risk #8 separately. Do not generalize that result to unnamed roles without evidence of vacancy. See [RFI 01](#rfi-01) and [RFI 02](#rfi-02).
 
 #### Fairness example
 
 Two applicants each submit a screenshot in place of a required license. One receives an informal call and submits the license before formal notification. The other receives a formal notice immediately. How should staff handle the first contact so neither applicant receives an extra correction opportunity or a shorter response period?
 
-#### Seven decisions requested from Noah
+#### Seven decisions requested
 
 1. What facts establish a potentially disqualifying deficiency, and who approves notification?
 2. May staff contact an applicant outside the formal five-business-day process? If so, for which facts, by what channel and with what documentation?
@@ -400,7 +400,7 @@ Use the [shared decision template](DECISIONS.md#decision-template) and link the 
 ## New question
 
 - **What I observed in a fictional example**
-- **What I need Noah to decide**
+- **Decision requested**
 - **Two possible interpretations and why the choice matters**
 - **Relevant governing section**
 - **Proposed next step pending direction**
