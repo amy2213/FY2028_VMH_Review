@@ -237,17 +237,53 @@ Appendix 3, printed p. 3, refers to Texas practice authority. Consider separatel
 
 ## RFI 06
 
-### Which submissions count toward 50%?
+### How should reviewers calculate the 50% invalid credential threshold in AM?
 
-**My question** — Is the counting unit one individual or one applicable submitted credential? How should we handle multiple credentials for one person, duplicate copies, supervisor-only records, irrelevant credentials, vacancies and revisions?
+**Open for Noah’s decision.** FY28 RFA §5.5(f) sets the threshold at 50% or more. The method below is a proposal for discussion. We have not established how reviewers currently calculate AM. Keep automation in demonstration mode until the counting rules are confirmed.
 
-**Test the difference** — Two providers submit three distinct credentials. One credential is invalid. Counting credentials gives 1 of 3. Counting affected people could give 1 of 2. Which method applies, and what if another valid credential covers the same duty?
+#### Five decisions for Noah
 
-**Proposed safeguard** — Do not infer invalidity from an absent file, screenshot, scope mismatch or failed lookup alone. Keep a zero denominator undetermined. Require an independent check before an adverse referral.
+1. **Counting unit.** Do we count individual providers or distinct applicable credentials? If one provider has both a valid and an expired credential, does a valid credential covering the duty affect the result?
+2. **Inclusion.** Which items in the table belong in the denominator? Which also count as invalid in the numerator?
+3. **Evidence.** What establishes invalidity, and what requires more verification? Who resolves disputed credentials?
+4. **Timing.** Which date controls validity? If corrected proof arrives during the five-business-day remedy period, should AM be recalculated? How should we preserve both determinations?
+5. **Documentation.** What exact AM entry should reviewers use when there are no countable submissions or validity remains unresolved? Where should reviewers record their calculation?
 
-**Decision requested** — Define numerator, denominator, verification date and treatment of corrected evidence before using an automated AM result.
+#### Proposed method for discussion
 
-*Reference — RFA §5.5(f), p. 15.*
+Divide confirmed invalid applicable credentials by all countable applicable credentials submitted, including those confirmed invalid. Compare the unrounded fraction with 50%. Do not automatically use AC as the denominator. Track missing required proof separately in AD.
+
+| Circumstance | Include in total? | Count as invalid? |
+|---|---|---|
+| Current and applicable | Yes | No |
+| Applicable and confirmed expired or revoked at the controlling date | Yes | Yes |
+| Missing document, screenshot only or explicit TBH vacancy | No | No |
+| Duplicate copy of the same credential | Once | Once if confirmed invalid |
+| Confirmed unrelated to the project | No | No |
+| Current license that does not establish the required specialty | Open | Open |
+| No registry match or unfamiliar issuer | Open | Open |
+| Training certificate only | Open | Open |
+| Multiple distinct credentials for one provider | Open | Open |
+| Supervisor-only credential | Open | Open |
+
+**Proposed AM entries** — FALSE below 50% and TRUE at or above 50% when the set and validity are confirmed. A zero denominator has no calculable rate. Refer unresolved cases for direction and document the open item. Do not substitute a missing document or failed search for confirmed invalidity.
+
+#### Six fictional examples for calibration
+
+These comparisons illustrate the effect of different assumptions. They do not establish approved counting rules.
+
+| Example | What changes the outcome? |
+|---|---|
+| A. One current, one confirmed expired, one missing | Counting three proposed people gives 1/3 (33.3%). Counting two submissions gives 1/2 (50%). Treating the missing item as invalid would give 2/3 (66.7%). |
+| B. One current, one confirmed expired, two TBH | Using all four proposed positions gives 1/4 (25%). Using two submissions gives 1/2 (50%). |
+| C. One current, one confirmed expired, one screenshot showing current status | Including the screenshot gives 1/3 (33.3%). Excluding it gives 1/2 (50%). Confirm how the AD screenshot rule affects AM. |
+| D. Three assigned recreation therapists, two expired certifications, two unrelated current LPC licenses | Counting all five gives 2/5 (40%). Counting only the three applicable certifications gives 2/3 (66.7%). |
+| E. Two providers, three credentials | One provider holds a current LPC and expired LCSW. The other holds a current LPC. Counting credentials gives 1/3 (33.3%). Counting a provider as invalid for any expired credential gives 1/2 (50%). What if the LPC fully qualifies both? |
+| F. One current, two unsuccessful registry searches | Neither unsuccessful search confirms invalidity. What additional verification is required before deciding AM? |
+
+**Suggested review note** — Record the application version, controlling date, included and excluded evidence, unresolved items, numerator, denominator, percentage, AM entry and any later correction. Obtain an independent check before an adverse referral.
+
+*References — FY28 RFA §4.14(g), §5.5 and §5.5(f), pp. 14–15. Related questions — [RFI 01](#rfi-01), [RFI 03](#rfi-03), [RFI 05](#rfi-05) and [RFI 07](#rfi-07).*
 
 ## RFI 07
 
