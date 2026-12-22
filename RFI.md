@@ -11,7 +11,7 @@ Use the [one-page brief](BRIEF.md) for the conversation. Open the supporting RFI
 | Decision | Supporting RFIs |
 |---|---|
 | 1. When should we contact an applicant? | [01 Future hires](#rfi-01) · [02 Unnamed providers](#rfi-02) · [03 Extra documents](#rfi-03) · [08 Notification](#rfi-08) |
-| 2. What establishes provider qualifications? | [04 Experiential therapy](#rfi-04) · [05 Verification](#rfi-05) · [07 Team roles](#rfi-07) |
+| 2. What establishes provider qualifications? | [04 Experiential therapy](#rfi-04) · [05 Document submission vs. verification](#rfi-05) · [07 Team roles](#rfi-07) |
 | 3. How should we calculate the invalid credential threshold? | [06 Counting rules and examples](#rfi-06) |
 
 **Critical** — 04, 06, 08. **High** — 02, 05. **Medium** — 01, 03, 07.
@@ -191,7 +191,15 @@ Identify who actually administers each therapy and compare their duties with the
 
 ## RFI 05
 
-### How should we document verification exceptions?
+### Does independent verification satisfy the credential submission requirement?
+
+**Question for management**
+
+Is the purpose of requiring a copy of the license or certification solely to establish the provider’s qualifications, or must the applicant submit the document itself even when a reviewer independently verifies the credential through the licensing or certifying authority’s database?
+
+**Example**
+
+The application names one counselor and includes only a database screenshot. The reviewer independently confirms that the counselor’s license is current and appropriate for the proposed service. Under the current workbook instructions, the reviewer records **AD = No** and **AE = Current**. Does the missing copy alone require a discrepancy notice and a request for the document, or may the reviewer document the verification and close the issue? Would the answer change if the applicant uploaded nothing?
 
 #### Governing requirements
 
@@ -205,7 +213,7 @@ AD records actual documents. AE records Current, Expired, No results or N/A. The
 
 | Situation | Decision still needed |
 |---|---|
-| 05A · Screenshot only | With an independently verified current license, confirm AD No and AE Current. Is the required document the only remedy, and how does AM treat it? |
+| 05A · Screenshot only | If independent verification is sufficient, what evidence must the reviewer retain and should AD still record No? If submission is mandatory, what follow-up is required? |
 | 05B · No public registry | What alternatives are sufficient? How should AE reflect that no search was possible? |
 | 05C · Registry search returns no match | What search attempts should we document before referral or contact? What additional evidence would establish invalidity? |
 | 05D · Unfamiliar issuer | Who determines whether an unfamiliar designation is acceptable for this modality? |
@@ -221,7 +229,7 @@ Record the document received, qualification fit, issuer, lookup date and result 
 
 #### Management determination
 
-**Screenshot instruction established.** Downstream coding, verification and contact rules remain open. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
+**Open.** Confirm whether submitting the document is an independent requirement. Identify the governing provision, any permitted exceptions, and the required AD, AE and applicant follow-up steps. The existing screenshot instruction remains in effect pending a decision. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
 ## RFI 07
 
