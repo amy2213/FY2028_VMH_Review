@@ -14,7 +14,7 @@
 | [02](#rfi-02) | Unnamed providers, contractors and [DCS counseling](#rfi-02c) | Open |
 | [03](#rfi-03) | Five credentials, three positions and mixed qualifications | Open |
 | [04](#rfi-04) | Experiential therapy qualifications | Open |
-| [05](#rfi-05) | Screenshots, mixed results and expired documents | Screenshot rule supplied. Coding open. |
+| [05](#rfi-05) | Credential documentation and verification • six scenarios | Screenshot rule supplied. Coding open. |
 | [06](#rfi-06) | The 50% denominator | Open |
 | [07](#rfi-07) | Supervision, support staff and service dogs | Open |
 | [08](#rfi-08) | When to notify, escalate or close | Open |
@@ -181,15 +181,59 @@ Identify who actually administers each therapy and compare their duties with the
 
 ## RFI 05
 
-### Screenshot, paper credential and registry status disagree
+### Credential documentation and verification standards
 
-**Known team instruction** — A database screenshot alone does not meet the credential document requirement.
+**Decision requested from Noah** — What evidence is sufficient for each situation below? For each answer, please specify what to enter in AD (document submission) and AE (independent verification), what to retain in the review note, and whether to contact the applicant, refer internally or close the check. Use [RFI 06](#rfi-06) to settle which items enter AM.
 
-**My question** — If the registry shows Current but the only submission is a screenshot, can we consistently code AD No and AE Current after independent verification? When one result is Expired and two are Current, which single AE value should we use? Which date controls a renewal?
+These six situations reflect issues encountered during screening. The examples omit applicant details. The screenshot rule is existing team guidance. Other coding suggestions are pending confirmation.
 
-**Decision requested** — Agree on a mixed-status convention, how to document a search with no results, and how to treat an expired document accompanied by current verification.
+#### 05A — Database screenshot instead of a credential
 
-*References — RFA §4.14(g), §5.5(f) and workbook AD and AE instructions.*
+A screenshot shows a current license. The applicant did not submit the required license document.
+
+**Known instruction** — The screenshot alone does not satisfy the submission requirement.
+
+**Question** — If the reviewer independently confirms current status, should we enter AD = No and AE = Current and request only the actual license or certification? Should the missing document remain separate from AM unless there is independent evidence of invalidity?
+
+#### 05B — No identifiable public verification database
+
+The applicant submits a professional certificate. The reviewer cannot locate a public registry for the issuer.
+
+**Questions** — Is the certificate sufficient? What alternative verification, if any, is expected? How should we code AE when no lookup could be performed? Who should confirm the next step before we ask for additional documentation?
+
+#### 05C — Provider absent from an existing registry
+
+The reviewer locates the appropriate registry but cannot find a matching record.
+
+**Questions** — What searches are expected by name, credential number or other identifier? What search details should we document? When should AE = No results lead to applicant contact or internal review? What further evidence would establish invalidity for AM?
+
+**Distinction for discussion** — In 05B no search was possible. In 05C a search was completed without a match. Neither observation alone establishes that a credential is invalid.
+
+#### 05D — Unfamiliar issuing organization
+
+A professional certification comes from an issuer absent from the team’s reference materials.
+
+**Questions** — What evidence establishes the issuer’s acceptability for the proposed service? Who decides equivalency, and when should reviewers refer an unfamiliar designation? Can we maintain an approved reference by modality with verification sources and an escalation contact? See [RFI 04](#rfi-04).
+
+#### 05E — Training certificates and certificates of completion
+
+The only evidence submitted is a workshop, course, continuing education or training certificate. Examples include equine-assisted therapy training, adventure therapy workshops and trauma-informed care courses.
+
+**Questions** — What distinguishes a qualifying professional certification from completion of training? Can any such document satisfy Appendix 3 for the assigned duty? If the required qualification remains unproven, should we enter AD = No and request specific proof? How should that gap be treated for AM?
+
+#### 05F — Out-of-state licenses and national certifications
+
+Appendix 3, printed p. 3, refers to Texas practice authority. Consider separately a license from another state, that license accompanied by evidence of Texas authorization, and a national certification issued by an organization based outside Texas.
+
+**Questions** — What Texas authorization must be documented at application for each role? Which evidence and verification sources are acceptable? How should reviewers distinguish a current credential with unresolved Texas practice authority from a credential confirmed invalid? Does either situation require a discrepancy notice?
+
+#### Workbook decisions
+
+- AE currently offers Current, Expired, No results and N/A. Confirm how to record a missing registry, pending equivalency review and multiple provider outcomes without inventing new workbook values.
+- Consider recording document type, credential fit, verification result and reviewer action separately in the supplemental worksheet.
+- Future clarification, outside the six observed cases — Which date controls if an expired document and current registry result disagree? Is an updated copy necessary?
+
+*References — FY28 RFA §§4.14(g) and 5.5(f), Annex B, Appendix 3, printed pp. 3–6, and Master AD, AE and AM header guidance.*
 
 ## RFI 06
 
