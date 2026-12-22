@@ -16,7 +16,7 @@
 | [04](#rfi-04) | Experiential therapy qualifications | Open |
 | [05](#rfi-05) | Credential documentation and verification • six scenarios | Screenshot rule supplied. Coding open. |
 | [06](#rfi-06) | The 50% denominator | Open |
-| [07](#rfi-07) | Supervision, support staff and service dogs | Open |
+| [07](#rfi-07) | Intake, assessments, supervision and team roles | Open |
 | [08](#rfi-08) | When to notify, escalate or close | Open |
 
 ## RFI 01
@@ -287,15 +287,64 @@ These comparisons illustrate the effect of different assumptions. They do not es
 
 ## RFI 07
 
-### Who counts when a team delivers services?
+### Who counts when a team delivers mental health services?
 
-**My question** — Should a supervisor who never treats clients appear in AC or AM? What about an equine handler, contracted evaluator or professional administering service dog assessments?
+**Open for Noah’s direction.** When a budget line says “assessments,” what evidence establishes the purpose, who performs the work and whether a credential is required at application? Please confirm the proposed distinctions below before reviewers use them to make findings.
 
-**Proposed approach** — Document duties individually. Capture required supervisor proof for providers accruing clinical hours. Confirm mental health delivery before including support staff.
+#### 07A — Intake, screening and assessment
 
-**Decision requested** — Define the distinction between a provider counted in AC, a person whose credential is required and a record counted in AM.
+**Start with purpose.** Find the duty in the proposed services, staff description and budget detail. Record what the worker does, what decision the activity informs and who interprets the result. Separate the allowability of a cost from the qualifications of the individual performing the work.
 
-*References — RFA §4.14(g), §5.5(j) and Appendix 3, pp. 3–7.*
+| Activity | FY28 source and distinction | Proposed reviewer action |
+|---|---|---|
+| Collecting eligibility documents, identifying needs or scheduling | RFA §3.10(z), p. 10, permits budgeting an employee for intake but does not recognize intake itself as a client service. Annex B, consolidated p. 49, describes intake. | Do not count someone in AC for intake alone. Check for separate treatment duties. |
+| Coordinating referrals and monitoring service needs | RFA §3.10(aa), p. 10, lists case management as a service under unallowable expenses or services. | Separate coordination from any clinical work. Review the cost and duties independently. |
+| Evaluating whether someone fits or would benefit from enrollment | RFA §3.10(bb), p. 10, lists this purpose under unallowable expenses or services. | Flag the specific service or cost for review. Do not treat every evaluation as an enrollment test. |
+| Initial clinical assessment or diagnostic evaluation | Appendix 3 §1(j), printed p. 3, expressly allows these in clinical counseling. Page 4 requires diagnosis and initial treatment planning under Texas licensed mental health professional licensure. | Identify the clinical professional, actual duties and oversight. Check applicable proof under §4.14(g). |
+| Distributing a questionnaire, recording a score, interpreting results or changing treatment | RFA §3.8, p. 8, and Appendix 3, printed pp. 4 and 8, cover pre/post clinical counseling assessments and outcomes. They do not assign every administrative task to a named provider category. | Separate clerical handling from clinical interpretation. Ask which tasks trigger provider reporting or proof. |
+| Regular mental health and depression assessments in the Service Dog Program | Appendix 3, printed p. 7, item 6, requires the organization to ensure assessments occur during participation. | Identify the assessor or referral arrangement. Confirm what must be documented at application versus during performance. Do not presume the trainer is the assessor. |
+
+**Budget cross-check** — RFA §3.10(jj), p. 11, also addresses an 85% allocation limit for certain staff, including intake specialists and case managers. Review that provision separately. It does not define who belongs in AC.
+
+#### 07B — Practice cases for a consistent decision
+
+| Fictional example | What needs a decision? |
+|---|---|
+| A DCS line lists “assessments” with no other detail | Does the narrative establish enrollment screening, clinical evaluation or outcome measurement? If it remains unclear, what specific clarification should we request? See [RFI 02C](#rfi-02c). |
+| A coordinator hands out PHQ-9 forms and enters responses. A counselor interprets them and adjusts the plan. | Proposed AC = 1 if these are the only duties. Does the answer change if the coordinator also scores the form or discusses the result? |
+| One clinician performs both intake and treatment | Count the person once for treatment. How should the reviewer document the separate intake duty and any allocation concerns? |
+| A service dog organization refers assessments to an outside partner | Does the application need named assessors and credentials, an agreement describing the arrangement, or another form of evidence? |
+| An assessment is used both for enrollment and clinical planning | What evidence separates the purposes and costs? Who reviews an allocation that cannot be distinguished? |
+
+#### 07C — Proposed staffing matrix
+
+These are discussion positions. AC measures proposed people under [RFI 01](#rfi-01). AD concerns documents required for individuals. AE records independent verification. The AM counting unit remains open under [RFI 06](#rfi-06).
+
+| Duty | Proposed AC treatment | Credential question |
+|---|---|---|
+| Counselor, supervised associate or LMSW delivering clinical care | Count each proposed provider once | Check the applicable Appendix 3 credential and supervision requirements. |
+| Supervisor overseeing clinical hours only | Track separately | §4.14(g) requires supervisor identification and credential proof for providers working toward clinical hours. Confirm AM treatment. |
+| Supervisor or program director who also treats clients | Count once for treatment | Verify the applicable treatment credential and supervision evidence. |
+| Administrative director, scheduler or support volunteer only | Exclude for these duties alone | Verify actual duties before requesting therapy credentials. |
+| Therapist delivering creative arts, recreation, equine or adventure therapy | Count each provider once | Check the corresponding qualification. See [RFI 04](#rfi-04). |
+| Equine handler, riding instructor, recreation coordinator, assistant or guide | Determine whether the person administers therapy or assists with an activity | Which duties require individual credentials on a multidisciplinary team? |
+| Dog trainer performing training only | Separate from mental health assessors | Check service dog requirements independently from mental health provider proof. |
+| Volunteer, outside contractor or privately funded clinician delivering therapy | Propose inclusion regardless of pay source | Confirm whether §4.14(g) applies to all proposed providers and how to handle unselected contractors. |
+| Explicitly budgeted future hire | Include when the proposed quantity is clear, pending RFI 01 | Do not infer an invalid credential from a vacancy. Evaluate Table B #8 for unnamed grant-funded salary positions. |
+
+**Supervision example** — Three associates accruing clinical hours and one supervisor who only supervises could mean AC = 3 and four required credential documents, assuming one per person. If the supervisor also treats clients, proposed AC = 4. Confirm whether supervisor-only documentation enters AM.
+
+#### Decisions requested from Noah
+
+1. Which activities qualify someone as a mental health provider? Where is the line between distributing, scoring, interpreting and acting on a screening tool?
+2. What evidence distinguishes program-fit evaluation from a clinical assessment, particularly when the same encounter serves both purposes?
+3. For service dog assessments, what is required at application, who must be identified and what may be verified after award?
+4. How should AC, AD, AE and AM treat supervisors, volunteers, contracted evaluators, non-grant-funded clinicians and staff with multiple roles?
+5. When duties remain unclear, what should be documented internally, what warrants a question to the applicant and what constitutes a formal deficiency?
+
+**Suggested note** — “The budget lists assessments under [line]. The narrative describes [purpose]. [Role] collects information and [role] interprets it. The record establishes [fact]. The remaining question is [specific gap]. Budget review and credential review recorded separately.”
+
+*Source map — FY28 RFA §§3.8, 3.10(z)–(bb), 3.10(jj), 4.14(g), 5.5(f) and 5.5(j). Annex B intake definition, consolidated p. 49. Appendix 3, printed pp. 3–8, consolidated pp. 77–82.*
 
 ## RFI 08
 
