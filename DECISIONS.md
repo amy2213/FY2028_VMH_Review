@@ -23,7 +23,7 @@ Follow the [meeting agenda](RFI.md#start-the-meeting-here) for the three decisio
 | [02](RFI.md#rfi-02) | When do unnamed staff or purchased services require a provider roster or applicant contact? | Open |
 | [03](RFI.md#rfi-03) | When do extra files materially affect qualification coverage or warrant contact? | Open |
 | [04](RFI.md#rfi-04) | Which qualifications and team arrangements satisfy each experiential modality? | Open |
-| [05](RFI.md#rfi-05) | Confirm downstream coding, verification exceptions and mixed AE results. | Coding and follow-up open |
+| [05](RFI.md#rfi-05) | Must the applicant submit the license or certification itself even when the reviewer independently verifies the provider’s qualifications in the issuing authority’s database? | Open. Confirm the governing provision, acceptable evidence, AD and AE entries, and whether a missing copy alone triggers a notice. |
 | [06](RFI.md#rfi-06) | Which submissions count for the 50% test and which date controls validity? | Open |
 | [07](RFI.md#rfi-07) | Clarify mixed duties, supervisor counting and assessment evidence. | Open |
 | [08](RFI.md#rfi-08) | When may staff clarify, when must they notify, and how do we handle similar earlier reviews? | Open |
