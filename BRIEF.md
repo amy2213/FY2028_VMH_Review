@@ -8,7 +8,7 @@ In the county example, the only counselor was listed as “to be hired” (TBH).
 
 **Decision needed** — What evidence triggers the five-business-day notice? When should we record Risk 8 for an unnamed salary position and seek guidance instead?
 
-RFA §§4.14(g), 5.5 and Table B #8 · [RFI 01](RFI.md#rfi-01) · [RFI 02](RFI.md#rfi-02) · [RFI 08](RFI.md#rfi-08)
+RFA §§4.14(g), 5.5 and Table B #8 · [RFI 01](RFI.md#rfi-01) · [RFI 02](RFI.md#rfi-02) · [RFI 03](RFI.md#rfi-03) · [RFI 08](RFI.md#rfi-08)
 
 ## 2. What qualifies an experiential therapy provider?
 
@@ -16,7 +16,7 @@ A licensed professional counselor (LPC) is assigned to deliver recreation therap
 
 **Decision needed** — Does the LPC license alone satisfy this assignment? If additional proof is required, what certification should we request and who decides equivalency?
 
-Annex B, Appendix 3, pp. 3–6 · [RFI 03](RFI.md#rfi-03) · [RFI 04](RFI.md#rfi-04) · [RFI 05](RFI.md#rfi-05) · [RFI 07](RFI.md#rfi-07)
+Annex B, Appendix 3, pp. 3–6 · [RFI 04](RFI.md#rfi-04) · [RFI 05](RFI.md#rfi-05) · [RFI 07](RFI.md#rfi-07)
 
 ## 3. How should we calculate the 50% threshold in AM?
 
