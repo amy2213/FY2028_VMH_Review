@@ -2,7 +2,7 @@
 
 **Working guide for discussion · Proposed workflow · Not official Texas Veterans Commission policy**
 
-[Start the review](#review-in-five-steps) · [Examples](#practice-cases) · [Questions for Noah](RFI.md) · [Shared decision log](DECISIONS.md) · [Record a decision](DECISIONS.md#decision-template)
+[Meeting brief](BRIEF.md) · [Start the review](#review-in-five-steps) · [Examples](#practice-cases) · [Review questions](RFI.md) · [Shared decision log](DECISIONS.md) · [Record a decision](DECISIONS.md#decision-template)
 
 ## Before sending a discrepancy email
 
