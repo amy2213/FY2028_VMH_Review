@@ -145,15 +145,39 @@ Evaluate Table B #8 independently if these are unnamed grant-funded salary posit
 
 ## RFI 04
 
-### A counselor license is supplied for an experiential therapy project
+### Can a clinical license alone satisfy experiential therapy provider requirements?
 
-**My question** — What credentials and issuing organizations satisfy each experiential modality? Who resolves unfamiliar designations? What if a clinician works alongside a certified experiential therapist?
+**Open — interpretation requested from Noah.** When a proposal assigns a licensed counselor to provide experiential therapy, what evidence should reviewers accept for that specific duty?
 
-**Proposed approach** — Establish who administers the therapy. A current LPC license alone does not establish recreation therapist certification. Request the applicable missing evidence for the assigned role. Keep service fit, qualification evidence and license validity separate.
+#### How the FY28 provisions fit together
 
-**Decision requested** — Approve a reference by modality covering accepted designations, verification sources, Texas practice requirements and escalation contact.
+| Governing provision | What it says | Question for screening |
+|---|---|---|
+| RFA §4.14(g), p. 14 | VMH applicants submit the licenses or certifications of all individuals providing mental health services. | Which credential establishes the qualification for the assigned role? |
+| Appendix 3, printed p. 3 (consolidated p. 77) | The introduction covers clinical counseling and experiential therapy together. It says services must be administered by “a Licensed Mental Health Provider or Certified Therapist licensed to practice in Texas.” | Does “or” allow either qualification for every modality? |
+| Appendix 3 §2, printed p. 4 (consolidated p. 78) | Provider Requirements lists certified creative arts, recreation, equine and adventure therapists. | Does each service require its corresponding certification? |
+| Appendix 3, printed pp. 5–6 (consolidated pp. 79–80) | The recreation and adventure descriptions expressly identify the corresponding certified therapist. The equine description also mentions mental health professionals and equine specialists working on activities. | How should reviewers distinguish the person administering therapy from other team members? |
 
-*References — RFA §§5.5(f), 5.5(i) and Appendix 3, pp. 3–6.*
+The reviewed provisions do not expressly say that a clinical license substitutes for a listed specialty certification or provide an exhaustive issuer list. Check current written FY28 Q&A and amendments before adopting an interpretation.
+
+#### Questions for Noah
+
+1. Does the general wording on p. 3 allow a Texas-licensed mental health professional to independently administer experiential therapy without the corresponding certification?
+2. Do the specific requirements on pp. 4–6 require the corresponding certification regardless of clinical licensure? Does the answer differ by modality?
+3. Can a licensed mental health professional and a certified experiential therapist satisfy the requirements together? What duties and proof must be documented for each person?
+4. If the proposal assigns recreation therapy to a counselor and the only submission is a current LPC license, should the reviewer issue a discrepancy, request clarification or refer the qualification question internally?
+5. If a current LPC license does not establish the required specialty qualification, how should we record AD and AE? Does that license enter the invalid count or denominator under §5.5(f)? See [RFI 06](#rfi-06).
+6. Which designations, issuing authorities and verification sources are acceptable for each modality? Who resolves unfamiliar credentials and Texas practice questions?
+
+#### Proposed approach pending direction
+
+Identify who actually administers each therapy and compare their duties with the specific Appendix 3 provider requirements. Give the modality-specific language particular weight. Record a current LPC license as evidence of clinical licensure. If specialty proof remains unresolved, document that gap separately from license validity and service fit. Seek written direction before treating the mismatch as an adverse finding.
+
+**Example for discussion** — Two LPCs are assigned to provide recreation therapy. Both licenses are current. Neither file contains a recreation therapist certification. What should the reviewer enter in AD, AE and AM, and what, if anything, should the applicant be asked to provide?
+
+**Requested outcome** — A reference for each modality listing accepted credentials, issuers, verification sources, Texas practice requirements, team arrangements and an escalation contact.
+
+*References — FY28 RFA §§4.14(g), 5.5(f), 5.5(i) and Annex B, Appendix 3, printed pp. 3–6.*
 
 ## RFI 05
 
