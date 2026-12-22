@@ -1,6 +1,6 @@
-# FY28 VMH | Shared decision log for Noah and reviewers
+# FY28 VMH | Shared decision log
 
-[Review guide](README.md) · [All RFIs](RFI.md) · [Applicant communication](RFI.md#rfi-08) · [Record a decision](#decision-template)
+[Meeting brief](BRIEF.md) · [Review guide](README.md) · [All RFIs](RFI.md) · [Applicant communication](RFI.md#rfi-08) · [Record a decision](#decision-template)
 
 **Purpose** — Give reviewers the same direction for materially similar cases. Keep applicant names, IDs, credential numbers, screenshots and correspondence in the authorized case system. Use only generalized facts here.
 
@@ -8,12 +8,12 @@
 
 | Topic | Guidance available | Limit |
 |---|---|---|
-| [01 · Explicit TBH](RFI.md#rfi-01) | **Case only.** Noah’s reported direction was that the example with one explicitly unfilled counselor position did not warrant a credential email. | No general rule or workbook codes confirmed. Do not assume unnamed positions are vacant. |
+| [01 · Explicit TBH](RFI.md#rfi-01) | **Case only.** The reported direction was that the example with one explicitly unfilled counselor position did not warrant a credential email. | No general rule or workbook codes confirmed. Do not assume unnamed positions are vacant. |
 | [05A · Screenshot](RFI.md#rfi-05) | **Existing team instruction.** A registry screenshot alone does not satisfy the required credential document submission. | This does not determine registry status, invalidity, AM treatment or the communication process. |
 
 These entries summarize previously reported guidance. No new team-wide decision has been recorded here. For a confirmed decision, check its scope, effective date and exceptions before applying it. If the facts differ, document the difference and refer the question.
 
-## Open decisions for Noah
+## Open decisions
 
 | RFI | Decision needed | Status |
 |---|---|---|
