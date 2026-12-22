@@ -12,7 +12,7 @@
 |---|---|---|
 | [01](#rfi-01) | Counting explicitly budgeted TBH providers | Email direction received for one example. Coding open. |
 | [02](#rfi-02) | Unnamed providers, contractors and [DCS counseling](#rfi-02c) | Open |
-| [03](#rfi-03) | Extra credentials and rotating coverage | Open |
+| [03](#rfi-03) | Five credentials, three positions and mixed qualifications | Open |
 | [04](#rfi-04) | Experiential therapy qualifications | Open |
 | [05](#rfi-05) | Screenshots, mixed results and expired documents | Screenshot rule supplied. Coding open. |
 | [06](#rfi-06) | The 50% denominator | Open |
@@ -91,15 +91,57 @@ These examples assume grant-funded salary positions, explicit TBH designations a
 
 ## RFI 03
 
-### Five provider credentials and three funded positions
+### Five credentials for three recreation therapy positions
 
-**My question** — If five therapists rotate through three positions, should we count five people? Can we close without contacting the applicant when the file identifies three assigned providers and shows the other two are unrelated?
+**Decision requested from Noah** — What evidence establishes that the proposed providers are covered? When do extra files justify asking the applicant for clarification? All examples are fictional. The proposed entries below are open for confirmation.
 
-**Proposed approach** — Reconcile people, roles and files separately. Document relief coverage and duplicate documents. Ask for clarification only when an unresolved difference affects provider coverage or a required determination.
+#### A. Five current recreation therapy certifications
 
-**Decision requested** — Confirm the treatment of backups, volunteers and providers funded outside the grant.
+The budget establishes three positions. Five different people submitted appropriate, current certifications. The application does not explain the two additional submissions.
 
-*References — RFA §4.14(g) and Appendix 3, pp. 3–5.*
+- If five therapists are confirmed to rotate through three positions, should AC be 5?
+- If only three are assigned and the others are unrelated, should AC be 3?
+- If coverage is unclear, do we record 3 based on the proposed quantity or ? pending clarification? Must reviewers identify each person before marking AD Yes?
+
+#### B. Three named therapists match and two additional LPC licenses are included
+
+The three budgeted therapists match the three current recreation therapy certifications. Two additional people have current licensed professional counselor (LPC) licenses. Nothing in the proposed project identifies either counselor as delivering recreation therapy.
+
+| AC | AD | AE | AM | Applicant contact |
+|---|---|---|---|---|
+| 3 | Yes | Current | FALSE | None solely for the extra files |
+
+**Proposed note** — “All three named recreation therapists have matching current certifications. Two additional LPC licenses were submitted. Neither counselor is identified as delivering the proposed therapy. Additional files recorded separately.”
+
+**Question** — Can we close the credential check and exclude both additional licenses from AM on this evidence? Would an expired license among those extra files change the action if the person has no project role?
+
+#### C. Same five documents, but the three positions are unnamed
+
+The budget specifies three recreation therapists. Three current recreation therapy certifications and two current LPC licenses were submitted. The narrative does not connect the five people to the three positions.
+
+**Question** — Are three appropriate certifications sufficient for three unnamed positions, or must the applicant identify who provides therapy? Confirm AC, AD, AE and AM and whether to contact the applicant. If clarification is needed, would this question resolve it?
+
+> Please identify which individuals will provide recreation therapy in the three budgeted positions and describe any shared or relief coverage. If the two counselors have project duties, please identify those duties.
+
+Evaluate Table B #8 independently if these are unnamed grant-funded salary positions.
+
+#### How should reviewers classify each document?
+
+| Evidence | Proposed treatment |
+|---|---|
+| Current credential matches the assigned service | Record as current and applicable. |
+| Current license for a person with no project role | Document separately. Confirm exclusion from the AM calculation. |
+| Applicable credential confirmed expired or revoked at the relevant date | Document the status and date. Evaluate under §5.5(f) using the confirmed counting rule. |
+| An assigned recreation therapist supplies only a current LPC license | Record the qualification evidence gap. The mismatch alone does not establish an invalid LPC license. See [RFI 04](#rfi-04). |
+
+**Additional decisions for Noah**
+
+1. Is a discrepancy notice ever warranted solely because five credentials were submitted for three positions? What evidence would change the answer?
+2. How should reviewers treat relief staff, volunteers and providers funded elsewhere who actually deliver therapy?
+3. If an LPC is explicitly assigned to provide recreation therapy without proof of the corresponding certification, which provisions apply — §4.14(g), §5.5(i), §5.5(f), or more than one? What documentation should we request?
+4. Which credentials belong in the numerator and denominator when project involvement is unclear? See [RFI 06](#rfi-06).
+
+*References — FY28 RFA §§4.14(g), 5.5(f), 5.5(i), Table B #8 and Annex B, Appendix 3, printed pp. 3–5.*
 
 ## RFI 04
 
