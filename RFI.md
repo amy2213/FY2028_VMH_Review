@@ -1,6 +1,6 @@
 # FY28 VMH | Questions for Noah
 
-[Return to the review guide](README.md) · [Decision record](#decision-record) · [Add a question](#new-question)
+[Return to the review guide](README.md) · [Shared decision log](DECISIONS.md) · [Add a question](#new-question)
 
 **RFI means request for information.** These questions are for internal discussion. An open question here is not an applicant deficiency. Use fictional examples and keep case material in the authorized system.
 
@@ -17,7 +17,7 @@
 | [05](#rfi-05) | Credential documentation and verification • six scenarios | Screenshot rule supplied. Coding open. |
 | [06](#rfi-06) | The 50% denominator | Open |
 | [07](#rfi-07) | Intake, assessments, supervision and team roles | Open |
-| [08](#rfi-08) | When to notify, escalate or close | Open |
+| [08](#rfi-08) | Consistent applicant communication and remedy opportunities | Open |
 
 ## RFI 01
 
@@ -348,29 +348,54 @@ These are discussion positions. AC measures proposed people under [RFI 01](#rfi-
 
 ## RFI 08
 
-### When should the reviewer contact the applicant?
+### When should reviewers document, escalate or contact an applicant?
 
-**My question** — Which issues can staff close with a note, which should go to a supervisor, and which require formal notification? Is there an approved clarification process distinct from the five-business-day deficiency notice?
+**Open for Noah’s direction.** How do we give applicants with materially similar deficiencies the same opportunity to respond while allowing reviewers to account for differences in the evidence?
 
-**Proposed approach** — Document the cited requirement, role, evidence reviewed, specific unresolved fact and next action. Escalate promptly when policy is unclear. Never assume an RFI extends an existing deadline.
+**Governing baseline** — Under FY28 RFA §5.5, TVC contacts applicants about identified deficiencies that could render an application ineligible and provides five business days from notification to respond and resolve them. Under §5.2, the Executive Director makes the final ineligibility determination. The proposed workflow below does not create a separate remedy period or authorize informal corrections.
 
-**Decision requested** — Confirm the notice trigger, approval owner, deadline calculation and required record of resolution.
+#### Before contacting an applicant
 
-*References — RFA §§5.1–5.5, pp. 14–16.*
+1. Which specific requirement applies?
+2. What did the applicant submit? Cite the field, attachment or budget line in the approved case record.
+3. What exactly is missing, insufficient or contradictory?
+4. Could the issue make the application ineligible? Is it instead a risk to record or a policy question to resolve internally?
+5. Would another applicant with the same material facts receive the same request, deadline and opportunity to respond? Check the [shared decision log](DECISIONS.md). Document the relevant difference if treatment varies.
+
+#### Proposed actions for discussion
+
+| Action | When it may fit | Example and record |
+|---|---|---|
+| Document and proceed | The record establishes compliance or no applicable omission. | Three assigned therapists have matching proof. Two unrelated files are explained. Note the reconciliation. |
+| Escalate internally | The question concerns how to interpret a rule or verify an unfamiliar credential. | Record the issuer, checks completed and decision needed. A failed lookup alone does not establish invalidity. |
+| Seek clarification only if authorized | A fact remains unclear after reviewing the application, and the approved process permits a question. | A DCS counseling line gives session totals but no staffing details. Confirm the authorized channel and timing before contact. |
+| Use the formal deficiency process | A specific deficiency could render the application ineligible. | An identified provider lacks required proof, including a screenshot in place of the required credential. Cite the requirement, identify the missing item and follow §5.5. |
+
+**Case boundary** — In the example discussed with Noah, one explicitly TBH counselor did not warrant a credential email. Record the staffing facts and assess Risk #8 separately. Do not generalize that result to unnamed roles without evidence of vacancy. See [RFI 01](#rfi-01) and [RFI 02](#rfi-02).
+
+#### Fairness example
+
+Two applicants each submit a screenshot in place of a required license. One receives an informal call and submits the license before formal notification. The other receives a formal notice immediately. How should staff handle the first contact so neither applicant receives an extra correction opportunity or a shorter response period?
+
+#### Seven decisions requested from Noah
+
+1. What facts establish a potentially disqualifying deficiency, and who approves notification?
+2. May staff contact an applicant outside the formal five-business-day process? If so, for which facts, by what channel and with what documentation?
+3. If a clarification leads to new documents or a correction, does that contact count as notification? Which event starts the clock, and which calendar controls the deadline?
+4. Which ambiguous determinations need supervisory review before contact? Who handles urgent referrals?
+5. When guidance changes, should earlier materially similar applications be reassessed? Who identifies them and records the result?
+6. Can the team use the [shared decision log](DECISIONS.md) for confirmed guidance? Who approves entries, updates the guide and communicates changes?
+7. What minimum note should reviewers keep when they investigate a potential deficiency and decide no notice is warranted?
+
+#### Minimum record proposed for the approved case system
+
+Record the source, observed facts, applicable provision, decision and reason, reviewer, date and any decision-log ID. If contact occurs, add the channel, timestamp, requested remedy, verified due date, response, corrected evidence and disposition. If no contact is warranted, explain what resolved the concern. Escalate promptly. An internal question does not pause an existing deadline.
+
+*References — FY28 RFA §§5.1–5.5, pp. 14–16, §4.14(g) and Table B, p. 17.*
 
 ## Decision record
 
-Copy this block under the relevant RFI. Preserve prior decisions when later guidance changes.
-
-- **RFI number and date**
-- **Answer and decision owner**
-- **Scope** — This example only, a defined scenario, or general guidance
-- **Authority or approved reference**
-- **AC / AD / AE / AM**
-- **Risk, contact and escalation instructions**
-- **Effective date and earlier reviews affected**
-- **Guide, worksheet or training change**
-- **Status** — Open / Awaiting confirmation / Confirmed / Superseded
+Use the [shared decision template](DECISIONS.md#decision-template) and link the resulting entry from the relevant RFI. Keep applicant-specific information in the authorized case record.
 
 ## New question
 
