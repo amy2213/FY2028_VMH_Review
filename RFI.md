@@ -11,7 +11,7 @@
 | Priority | Question | Status |
 |---|---|---|
 | [01](#rfi-01) | Counting explicitly budgeted TBH providers | Email direction received for one example. Coding open. |
-| [02](#rfi-02) | Generic service titles and unnamed contractors | Open |
+| [02](#rfi-02) | Unnamed providers, contractors and [DCS counseling](#rfi-02c) | Open |
 | [03](#rfi-03) | Extra credentials and rotating coverage | Open |
 | [04](#rfi-04) | Experiential therapy qualifications | Open |
 | [05](#rfi-05) | Screenshots, mixed results and expired documents | Screenshot rule supplied. Coding open. |
@@ -55,6 +55,39 @@ These examples assume grant-funded salary positions, explicit TBH designations a
 **Decision requested** — Minimum evidence for a staffing clarification, and when a clarification becomes a formal deficiency.
 
 *References — RFA §4.14(g) and Table B #8, #12 and #14. Annex B §9.*
+
+### RFI 02C
+
+#### Direct Client Services (DCS) — Counseling without identified providers
+
+**Fictional example.** The budget contains one $150,000 DCS line for counseling. The detail lists initial assessments, treatment planning, individual and group counseling, trauma-focused therapy and follow-up assessments. The application gives no provider count, practitioner names, vendor, hiring or contracting status, or credentials.
+
+**What should trigger applicant contact?** We can identify the proposed services. We cannot establish who will deliver them, how many people are involved or whether they meet the clinical counseling requirements. One budget line does not establish one provider. The record also does not establish a vacancy or a purchase from a third party.
+
+| Review field | What we can document pending direction |
+|---|---|
+| AC · Provider quantity | Proposed **?** because the application does not establish headcount. |
+| AD · Submission | No credentials located. Confirm how to code this when no practitioners are identified. |
+| AE · Verification | No practitioner identified for lookup. No search was performed, so “No results” would be misleading. |
+| AM · Invalid credentials | No countable set established. No percentage can be calculated. |
+| AP · Service fit | Compare the activities with Appendix 3 separately from provider qualifications. |
+| BA · Risk #8 | This DCS line alone does not establish an unnamed grant-funded salary position. |
+| BE · Risk #12 | Determine whether grant funds will purchase client services. Ask what evidence is sufficient. |
+| BF · Risk #13 | Check other budget categories for similar services. |
+| BG · Risk #14 | Document whether the service or cost is actually unclear and why significant revisions would be needed. |
+
+**Questions for Noah**
+
+1. Is AC = **?** sufficient, or should the reviewer request a provider count?
+2. Does AD = **No** apply when no credentials are included and no individual is identified? How should we record AE and AM?
+3. Should we request clarification of the delivery arrangement, request credentials, or document the uncertainty without contacting the applicant? What evidence changes that decision?
+4. Is the DCS classification alone sufficient for Risk #12? If additional evidence is needed, what should we look for?
+5. If services and costs are clear, can missing provider information alone support Risk #14?
+6. When must provider qualifications be verified in this situation — eligibility screening, negotiations or before service delivery? What must be resolved during screening under §4.14(g)?
+
+**Decision requested** — Confirm workbook entries, risk findings, applicant contact and the reviewer note for this scenario. The explicitly TBH example in [RFI 01](#rfi-01) does not settle this case.
+
+*References — RFA §§4.14(g), 5.5(a), (f), (i) and (k), Table B #8 and #12–14, Annex B §9 and Appendix 3 §1.*
 
 ## RFI 03
 
