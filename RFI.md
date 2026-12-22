@@ -6,150 +6,156 @@
 
 ## Start the meeting here
 
-**What evidence should trigger a credential request, and how do we record an unfilled position without treating it as a missing license?**
+Use the [one-page brief](BRIEF.md) for the conversation. Open the supporting RFIs only as needed. Priorities below are suggested meeting priorities. An open question does not establish a deficiency.
 
-| Priority | Question | Status |
-|---|---|---|
-| [01](#rfi-01) | Counting explicitly budgeted TBH providers | Email direction received for one example. Coding open. |
-| [02](#rfi-02) | Unnamed providers, contractors and [DCS counseling](#rfi-02c) | Open |
-| [03](#rfi-03) | Five credentials, three positions and mixed qualifications | Open |
-| [04](#rfi-04) | Experiential therapy qualifications | Open |
-| [05](#rfi-05) | Credential documentation and verification • six scenarios | Screenshot rule supplied. Coding open. |
-| [06](#rfi-06) | The 50% denominator | Open |
-| [07](#rfi-07) | Intake, assessments, supervision and team roles | Open |
-| [08](#rfi-08) | Consistent applicant communication and remedy opportunities | Open |
+| Decision | Supporting RFIs |
+|---|---|
+| 1. When should we contact an applicant? | [01 Future hires](#rfi-01) · [02 Unnamed providers](#rfi-02) · [03 Extra documents](#rfi-03) · [08 Notification](#rfi-08) |
+| 2. What establishes provider qualifications? | [04 Experiential therapy](#rfi-04) · [05 Verification](#rfi-05) · [07 Team roles](#rfi-07) |
+| 3. How should we calculate the invalid credential threshold? | [06 Counting rules and examples](#rfi-06) |
+
+**Critical** — 04, 06, 08. **High** — 02, 05. **Medium** — 01, 03, 07.
+
+References to workbook instructions describe the original Master headers and comments. The governing citation for invalid credentials is §5.5(f), even though the AM header says 5.15.f. Proposed codes and examples are for discussion until confirmed.
+
+# Decision 1 · When should we contact an applicant?
 
 ## RFI 01
 
-### How should we count providers explicitly listed as to be hired (TBH)?
+### How do we code explicit future hires?
 
-**Direction received** — In the county example, the only counselor was listed as TBH and no credentials were submitted. The guidance for that example was that no discrepancy email was needed. The proposed entries below are awaiting confirmation.
+#### Governing requirements
 
-**Question for discussion** — Should AC capture the total number of mental health providers the application clearly proposes, including future hires, regardless of whether credentials were submitted? If the budget clearly says the organization will hire three counselors, I would enter **3 in AC**. Should we assess AD only for individuals whose credentials are currently required and document the unnamed salary positions under BA?
+RFA §4.14(g) covers documentation for people providing mental health services. The local government exemption in §4.14(h) covers IRS determination letters and financial documents. Table B #8 addresses unnamed grant-funded salary positions.
 
-| Proposed staffing | AC | AD | AE | AM | BA · Risk #8 |
-|---|---:|---|---|---|---|
-| One TBH counselor | 1 | N/A | N/A | N/A | TRUE |
-| Three TBH counselors | 3 | N/A | N/A | N/A | TRUE |
-| Two named counselors and one TBH. Both required credentials submitted and verified current | 3 | Yes | Current | FALSE | TRUE |
-| Two named counselors and one TBH. One required credential missing | 3 | No | Record actual lookup results | Pending review | TRUE |
+#### Workbook instructions
 
-These examples assume grant-funded salary positions, explicit TBH designations and no conflicting assignments elsewhere in the application. The last row describes follow-up work in AE and AM, not new workbook response options. In that example, address the missing proof for the named provider separately from the vacancy.
+AC asks for the known quantity after comparing Salary & Fringe with credential documents. It accepts a number, ? or N/A. BA directs reviewers to check salary position names. AD records submission, AE verification and AM the invalidity threshold.
 
-**Please confirm** whether these entries apply across applicant types and VMH modalities. Should we reserve **?** for an indeterminate proposed headcount and **N/A** for cases where AC does not apply? How should we handle a TBH line if the narrative identifies someone already performing that role?
+#### Remaining questions
 
-**Suggested reviewer note** — “The budget proposes three counselors, all marked TBH. AC = 3. No individuals are assigned elsewhere in the application. No credential request based solely on these vacancies. Risk #8 recorded once.”
+1. If the budget clearly proposes three counselors to be hired (TBH), should AC include all three? Confirm the codes below for TBH-only and mixed staffing.
+2. Does the same coding apply across applicant types and modalities? What if the narrative assigns an existing employee to a line marked TBH?
 
-**Counting boundary** — A proposed provider can count in AC without creating a current credential obligation in AD. Do not automatically use AC as the AM denominator. See [RFI 06](#rfi-06). For unnamed roles without an explicit TBH designation, see [RFI 02](#rfi-02).
+| Grant-funded salary example | AC | AD | AE | AM | BA |
+|---|---|---|---|---|---|
+| One explicitly TBH | 1 | N/A | N/A | N/A | TRUE |
+| Three explicitly TBH | 3 | N/A | N/A | N/A | TRUE |
+| Two named, both documents submitted and current, plus one TBH | 3 | Yes | Current | FALSE | TRUE |
+| Two named, one required document missing, plus one TBH | 3 | No | Record actual results | Refer to [06](#rfi-06) | TRUE |
 
-*References — FY28 RFA §§4.14(g)–(h), 5.5(a), 5.5(f), Table B #8 and Annex B, Appendix 3.*
+The last row describes follow-up actions for AE and AM, not additional dropdown choices.
+
+#### Proposed reviewer approach
+
+Record the proposed headcount and the vacancies separately. Address a missing document for an assigned provider specifically. Assess #8 once. Do not automatically use AC as the AM denominator.
+
+#### Management determination
+
+**Case-specific direction received.** No credential email was warranted for the county example involving one explicitly TBH counselor. Workbook codes and broader application remain open. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
 ## RFI 02
 
-### The budget says “counselor” without a name or TBH designation
+### What if a role is unnamed and the application never says TBH?
 
-**My question** — What evidence lets us distinguish an unnamed current provider from a future hire? If a vendor budgets 300 counseling sessions without a staffing count, when should we request a roster?
+#### Governing requirements
 
-**Proposed approach** — Read the staffing narrative and contract first. Record ? when the total is genuinely unknown. Keep #8 limited to grant-funded salary positions. Evaluate #12 separately for purchased client services.
+RFA §§4.14(g) and 5.5(a) address required documents and completeness. Table B distinguishes unnamed grant-funded salary positions (#8), purchased client services (#12) and unclear services or costs requiring significant revisions (#14). Annex B §9 addresses budgeting.
 
-**Decision requested** — Minimum evidence for a staffing clarification, and when a clarification becomes a formal deficiency.
+#### Workbook instructions
 
-*References — RFA §4.14(g) and Table B #8, #12 and #14. Annex B §9.*
+AC allows ? when quantity cannot be established. BA points to Salary & Fringe. BE directs reviewers to examine Direct Client Services (DCS) and Other Direct Costs (ODC) for contracted services. The headers do not say that every unknown count warrants notification.
+
+#### Remaining questions
+
+**02A · Salary.** Two counselors are budgeted without names or hiring status. Does a current-services narrative mentioning two employees establish that those same people will deliver the project? When should we request proof?
+
+**02B · Contractor.** A contract lists a single unnamed therapist or a vendor pool providing 300 sessions. What evidence establishes a selected provider? When must the applicant supply a roster, and do salary and contract roles have the same documentation timing?
 
 ### RFI 02C
 
-#### Direct Client Services (DCS) — Counseling without identified providers
+**DCS counseling without identified providers.** A fictional $150,000 line describes assessments, treatment plans and individual and group therapy. The application gives no practitioners, headcount, vendor, selection status or credentials.
 
-**Fictional example.** The budget contains one $150,000 DCS line for counseling. The detail lists initial assessments, treatment planning, individual and group counseling, trauma-focused therapy and follow-up assessments. The application gives no provider count, practitioner names, vendor, hiring or contracting status, or credentials.
+- Is AC = ? sufficient? If no provider can be identified, what should we enter in AD, AE and AM?
+- Should we seek a staffing explanation, request credentials or document the unknown? What evidence changes the decision?
+- Does DCS placement establish #12, or must the narrative show a purchase? If services and costs are clear, could missing provider information alone support #14?
+- What must be verified at screening, negotiations and before delivery?
 
-**What should trigger applicant contact?** We can identify the proposed services. We cannot establish who will deliver them, how many people are involved or whether they meet the clinical counseling requirements. One budget line does not establish one provider. The record also does not establish a vacancy or a purchase from a third party.
+#### Proposed reviewer approach
 
-| Review field | What we can document pending direction |
-|---|---|
-| AC · Provider quantity | Proposed **?** because the application does not establish headcount. |
-| AD · Submission | No credentials located. Confirm how to code this when no practitioners are identified. |
-| AE · Verification | No practitioner identified for lookup. No search was performed, so “No results” would be misleading. |
-| AM · Invalid credentials | No countable set established. No percentage can be calculated. |
-| AP · Service fit | Compare the activities with Appendix 3 separately from provider qualifications. |
-| BA · Risk #8 | This DCS line alone does not establish an unnamed grant-funded salary position. |
-| BE · Risk #12 | Determine whether grant funds will purchase client services. Ask what evidence is sufficient. |
-| BF · Risk #13 | Check other budget categories for similar services. |
-| BG · Risk #14 | Document whether the service or cost is actually unclear and why significant revisions would be needed. |
+Compare current and proposed duties with the budget and contracts. Record a known quantity when supported. A session count does not establish headcount. Do not assume vacancy, report an unperformed search as No results or infer invalidity. Assess #8, #12, #13 and #14 independently. See [07](#rfi-07) for assessment duties.
 
-**Questions**
+#### Management determination
 
-1. Is AC = **?** sufficient, or should the reviewer request a provider count?
-2. Does AD = **No** apply when no credentials are included and no individual is identified? How should we record AE and AM?
-3. Should we request clarification of the delivery arrangement, request credentials, or document the uncertainty without contacting the applicant? What evidence changes that decision?
-4. Is the DCS classification alone sufficient for Risk #12? If additional evidence is needed, what should we look for?
-5. If services and costs are clear, can missing provider information alone support Risk #14?
-6. When must provider qualifications be verified in this situation — eligibility screening, negotiations or before service delivery? What must be resolved during screening under §4.14(g)?
-
-**Decision requested** — Confirm workbook entries, risk findings, applicant contact and the reviewer note for this scenario. The explicitly TBH example in [RFI 01](#rfi-01) does not settle this case.
-
-*References — RFA §§4.14(g), 5.5(a), (f), (i) and (k), Table B #8 and #12–14, Annex B §9 and Appendix 3 §1.*
+**Open.** Define the evidence that triggers contact and the minimum application-stage documentation for each staffing model. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
 ## RFI 03
 
-### Five credentials for three recreation therapy positions
+### When do five credentials for three positions require follow-up?
 
-**Decision requested** — What evidence establishes that the proposed providers are covered? When do extra files justify asking the applicant for clarification? All examples are fictional. The proposed entries below are open for confirmation.
+#### Governing requirements
 
-#### A. Five current recreation therapy certifications
+RFA §4.14(g) and Appendix 3, pp. 3–5, address proof for people delivering the service. These provisions do not prescribe one file per budgeted position.
 
-The budget establishes three positions. Five different people submitted appropriate, current certifications. The application does not explain the two additional submissions.
+#### Workbook instructions
 
-- If five therapists are confirmed to rotate through three positions, should AC be 5?
-- If only three are assigned and the others are unrelated, should AC be 3?
-- If coverage is unclear, do we record 3 based on the proposed quantity or ? pending clarification? Must reviewers identify each person before marking AD Yes?
+AC directs a comparison between budgeted providers and submitted credentials. AD asks whether all required documents were submitted. Neither header makes extra files an automatic discrepancy.
 
-#### B. Three named therapists match and two additional LPC licenses are included
+#### Remaining questions
 
-The three budgeted therapists match the three current recreation therapy certifications. Two additional people have current licensed professional counselor (LPC) licenses. Nothing in the proposed project identifies either counselor as delivering recreation therapy.
-
-| AC | AD | AE | AM | Applicant contact |
-|---|---|---|---|---|
-| 3 | Yes | Current | FALSE | None solely for the extra files |
-
-**Proposed note** — “All three named recreation therapists have matching current certifications. Two additional LPC licenses were submitted. Neither counselor is identified as delivering the proposed therapy. Additional files recorded separately.”
-
-**Question** — Can we close the credential check and exclude both additional licenses from AM on this evidence? Would an expired license among those extra files change the action if the person has no project role?
-
-#### C. Same five documents, but the three positions are unnamed
-
-The budget specifies three recreation therapists. Three current recreation therapy certifications and two current LPC licenses were submitted. The narrative does not connect the five people to the three positions.
-
-**Question** — Are three appropriate certifications sufficient for three unnamed positions, or must the applicant identify who provides therapy? Confirm AC, AD, AE and AM and whether to contact the applicant. If clarification is needed, would this question resolve it?
-
-> Please identify which individuals will provide recreation therapy in the three budgeted positions and describe any shared or relief coverage. If the two counselors have project duties, please identify those duties.
-
-Evaluate Table B #8 independently if these are unnamed grant-funded salary positions.
-
-#### How should reviewers classify each document?
-
-| Evidence | Proposed treatment |
+| Evidence | Decision needed |
 |---|---|
-| Current credential matches the assigned service | Record as current and applicable. |
-| Current license for a person with no project role | Document separately. Confirm exclusion from the AM calculation. |
-| Applicable credential confirmed expired or revoked at the relevant date | Document the status and date. Evaluate under §5.5(f) using the confirmed counting rule. |
-| An assigned recreation therapist supplies only a current LPC license | Record the qualification evidence gap. The mismatch alone does not establish an invalid LPC license. See [RFI 04](#rfi-04). |
+| Five certified therapists rotate through three positions | Should AC be 5 when all five deliver services? How should relief, volunteer or separately funded staff be treated? |
+| Three named recreation therapists match. Two additional LPC licenses have no apparent project role. | Can we close without contact and exclude those licenses from AM? Would an expired extra license change the answer? |
+| Same five files, but no assignments are identified | Are three matching qualifications enough, or must providers be linked individually? When is AC 3 versus ? and what should AD show? |
 
-**Additional decisions**
+#### Proposed reviewer approach
 
-1. Is a discrepancy notice ever warranted solely because five credentials were submitted for three positions? What evidence would change the answer?
-2. How should reviewers treat relief staff, volunteers and providers funded elsewhere who actually deliver therapy?
-3. If an LPC is explicitly assigned to provide recreation therapy without proof of the corresponding certification, which provisions apply — §4.14(g), §5.5(i), §5.5(f), or more than one? What documentation should we request?
-4. Which credentials belong in the numerator and denominator when project involvement is unclear? See [RFI 06](#rfi-06).
+Document matches and any material gap. Where three named providers are fully covered and the other files are unrelated, propose AC 3, AD Yes, AE Current and AM FALSE, assuming all applicable credentials are current. Ask about assignments only when the uncertainty matters. For an LPC actually assigned to recreation therapy, use [04](#rfi-04). For counting, use [06](#rfi-06).
 
-*References — FY28 RFA §§4.14(g), 5.5(f), 5.5(i), Table B #8 and Annex B, Appendix 3, printed pp. 3–5.*
+#### Management determination
+
+**Open.** Confirm when additional documents change the finding or warrant contact. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
+
+## RFI 08
+
+### When should a concern trigger formal notification?
+
+#### Governing requirements
+
+RFA §§5.1–5.5 require an opportunity to resolve identified deficiencies that could render the application ineligible. The response period is five business days from notification. The Executive Director makes the final ineligibility decision.
+
+#### Workbook instructions
+
+BI describes a phone conversation, a read-receipt email and movement from SUBMITTED-ELIGIBILITY REVIEW to SUBMITTED-REVISION. BJ tracks the due date and BK the return. The sample WORKDAY formula omits a holiday list. Check the approved calendar.
+
+#### Remaining questions
+
+1. What minimum facts trigger notification and who approves it?
+2. Is informal clarification permitted? For which facts, by what channel and with what record?
+3. If clarification produces a new document, which contact starts the five-business-day period?
+4. Which ambiguities require supervisory review, and who handles urgent cases?
+5. When guidance changes, who identifies and reassesses earlier similar cases?
+6. Who confirms entries in the shared log and communicates changes?
+7. What note is sufficient when no notice is warranted?
+
+**Fairness test** — Two applicants submit screenshots instead of required licenses. One is called informally before receiving a notice. How do we ensure both have the same opportunity and time to correct the omission?
+
+#### Proposed reviewer approach
+
+Before contact, record the requirement, evidence, gap, possible effect on eligibility and how similar cases were handled. Document resolved concerns. Escalate interpretive issues promptly. Use informal clarification only if authorized. Follow §5.5 for potentially disqualifying deficiencies. Record the notification time, deadline, response and disposition. An internal question does not pause the deadline.
+
+#### Management determination
+
+**Open.** Confirm the trigger, permitted channels, clock start and record for comparable cases. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
+
+# Decision 2 · What establishes provider qualifications?
 
 ## RFI 04
 
 ### Can a clinical license alone satisfy experiential therapy provider requirements?
 
-**Open — interpretation requested.** When a proposal assigns a licensed counselor to provide experiential therapy, what evidence should reviewers accept for that specific duty?
-
-#### How the FY28 provisions fit together
+#### Governing requirements
 
 | Governing provision | What it says | Question for screening |
 |---|---|---|
@@ -160,7 +166,11 @@ Evaluate Table B #8 independently if these are unnamed grant-funded salary posit
 
 The reviewed provisions do not expressly say that a clinical license substitutes for a listed specialty certification or provide an exhaustive issuer list. Check current written FY28 Q&A and amendments before adopting an interpretation.
 
-#### Questions
+#### Workbook instructions
+
+AD and AE separate credential documentation from status. AM lists example registries and acknowledges uncertainty about experiential therapy. The listed databases are not an exhaustive list of accepted qualifications.
+
+#### Remaining questions
 
 1. Does the general wording on p. 3 allow a Texas-licensed mental health professional to independently administer experiential therapy without the corresponding certification?
 2. Do the specific requirements on pp. 4–6 require the corresponding certification regardless of clinical licensure? Does the answer differ by modality?
@@ -169,79 +179,98 @@ The reviewed provisions do not expressly say that a clinical license substitutes
 5. If a current LPC license does not establish the required specialty qualification, how should we record AD and AE? Does that license enter the invalid count or denominator under §5.5(f)? See [RFI 06](#rfi-06).
 6. Which designations, issuing authorities and verification sources are acceptable for each modality? Who resolves unfamiliar credentials and Texas practice questions?
 
-#### Proposed approach pending direction
+#### Proposed reviewer approach
 
 Identify who actually administers each therapy and compare their duties with the specific Appendix 3 provider requirements. Give the modality-specific language particular weight. Record a current LPC license as evidence of clinical licensure. If specialty proof remains unresolved, document that gap separately from license validity and service fit. Seek written direction before treating the mismatch as an adverse finding.
 
 **Example for discussion** — Two LPCs are assigned to provide recreation therapy. Both licenses are current. Neither file contains a recreation therapist certification. What should the reviewer enter in AD, AE and AM, and what, if anything, should the applicant be asked to provide?
 
-**Requested outcome** — A reference for each modality listing accepted credentials, issuers, verification sources, Texas practice requirements, team arrangements and an escalation contact.
+#### Management determination
 
-*References — FY28 RFA §§4.14(g), 5.5(f), 5.5(i) and Annex B, Appendix 3, printed pp. 3–6.*
+**Open.** Request a reference for each modality listing accepted credentials, issuers, verification sources, Texas practice requirements, team arrangements and an escalation contact. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
 ## RFI 05
 
-### Credential documentation and verification standards
+### How should we document verification exceptions?
 
-**Decision requested** — What evidence is sufficient for each situation below? For each answer, please specify what to enter in AD (document submission) and AE (independent verification), what to retain in the review note, and whether to contact the applicant, refer internally or close the check. Use [RFI 06](#rfi-06) to settle which items enter AM.
+#### Governing requirements
 
-These six situations reflect issues encountered during screening. The examples omit applicant details. The screenshot rule is existing team guidance. Other coding suggestions are pending confirmation.
+RFA §4.14(g) covers submission. Section 5.5(f) addresses invalidity. Appendix 3, pp. 3–6, sets out provider requirements and Texas practice language.
 
-#### 05A — Database screenshot instead of a credential
+#### Workbook instructions
 
-A screenshot shows a current license. The applicant did not submit the required license document.
+AD records actual documents. AE records Current, Expired, No results or N/A. The AD and AE comments distinguish the credential document from its status. Existing team guidance excludes a screenshot alone as acceptable submission. AM lists example search resources.
 
-**Known instruction** — The screenshot alone does not satisfy the submission requirement.
+#### Remaining questions
 
-**Question** — If the reviewer independently confirms current status, should we enter AD = No and AE = Current and request only the actual license or certification? Should the missing document remain separate from AM unless there is independent evidence of invalidity?
+| Situation | Decision still needed |
+|---|---|
+| 05A · Screenshot only | With an independently verified current license, confirm AD No and AE Current. Is the required document the only remedy, and how does AM treat it? |
+| 05B · No public registry | What alternatives are sufficient? How should AE reflect that no search was possible? |
+| 05C · Registry search returns no match | What search attempts should we document before referral or contact? What additional evidence would establish invalidity? |
+| 05D · Unfamiliar issuer | Who determines whether an unfamiliar designation is acceptable for this modality? |
+| 05E · Training certificate | What distinguishes completion of training from an accepted professional certification? When is proof missing? |
+| 05F · Out-of-state license or national certification | What demonstrates Texas practice authority at submission? How should reviewers distinguish an authorization gap from invalid licensure? |
+| Mixed outcomes | If individual statuses differ, which single AE entry should be used and where should the breakdown be recorded? |
 
-#### 05B — No identifiable public verification database
+**Future clarification** — Which date controls when a document has expired but a registry shows a renewal?
 
-The applicant submits a professional certificate. The reviewer cannot locate a public registry for the issuer.
+#### Proposed reviewer approach
 
-**Questions** — Is the certificate sufficient? What alternative verification, if any, is expected? How should we code AE when no lookup could be performed? Who should confirm the next step before we ask for additional documentation?
+Record the document received, qualification fit, issuer, lookup date and result separately. Distinguish a search without a match from no available registry. Do not infer invalidity from either alone. Use [04](#rfi-04) for equivalency and [06](#rfi-06) for AM.
 
-#### 05C — Provider absent from an existing registry
+#### Management determination
 
-The reviewer locates the appropriate registry but cannot find a matching record.
+**Screenshot instruction established.** Downstream coding, verification and contact rules remain open. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
-**Questions** — What searches are expected by name, credential number or other identifier? What search details should we document? When should AE = No results lead to applicant contact or internal review? What further evidence would establish invalidity for AM?
+## RFI 07
 
-**Distinction for discussion** — In 05B no search was possible. In 05C a search was completed without a match. Neither observation alone establishes that a credential is invalid.
+### Which duties establish a provider role?
 
-#### 05D — Unfamiliar issuing organization
+#### Governing requirements
 
-A professional certification comes from an issuer absent from the team’s reference materials.
+| Activity | Governing distinction |
+|---|---|
+| Intake, coordination and enrollment | RFA §3.10(z)–(bb) distinguishes intake staffing from a service and addresses case management and program-fit evaluation. Annex B defines intake on consolidated p. 49. Review §3.10(jj) separately for the 85% allocation provision. |
+| Clinical assessment | Appendix 3, pp. 3–4, allows initial assessments and diagnostic evaluations in counseling. Diagnosis and initial treatment planning require Texas licensed mental health professional oversight. |
+| Outcomes and service dogs | RFA §3.8 and Appendix 3, pp. 4 and 8, cover counseling outcome measures. Appendix 3, p. 7, requires regular mental health and depression assessments during service dog participation. |
+| Clinical supervision | Under §4.14(g), individuals accruing clinical hours must identify a supervisor and provide the supervisor’s credential. |
 
-**Questions** — What evidence establishes the issuer’s acceptability for the proposed service? Who decides equivalency, and when should reviewers refer an unfamiliar designation? Can we maintain an approved reference by modality with verification sources and an escalation contact? See [RFI 04](#rfi-04).
+#### Workbook instructions
 
-#### 05E — Training certificates and certificates of completion
+AC records provider quantity. AD checks documents, including required supervisor proof. AE records status. AM screens invalidity. The fields can describe different populations.
 
-The only evidence submitted is a workshop, course, continuing education or training certificate. Examples include equine-assisted therapy training, adventure therapy workshops and trauma-informed care courses.
+#### Remaining questions
 
-**Questions** — What distinguishes a qualifying professional certification from completion of training? Can any such document satisfy Appendix 3 for the assigned duty? If the required qualification remains unproven, should we enter AD = No and request specific proof? How should that gap be treated for AM?
+1. Who counts when one person distributes or scores a screening tool and another interprets it or changes treatment?
+2. How do we classify a single evaluation used for both enrollment and clinical planning? What should staff request when the budget says only “assessments”?
+3. For service dog assessments by staff or partners, what evidence is needed at application versus during performance?
+4. How should AC and AM handle a supervisor who oversees clinical hours only? What changes if the supervisor also treats clients?
+5. Which duties trigger credentials for handlers, coordinators, volunteers, directors, contractors or clinicians funded elsewhere? When is an unclear duty a reason to contact the applicant?
 
-#### 05F — Out-of-state licenses and national certifications
+#### Proposed reviewer approach
 
-Appendix 3, printed p. 3, refers to Texas practice authority. Consider separately a license from another state, that license accompanied by evidence of Texas authorization, and a national certification issued by an organization based outside Texas.
+Record who collects information, who interprets it and the purpose of the encounter. Separate duties from funding source. Count a person once across roles when establishing headcount. For three associates and one supervisor who only supervises, proposed AC is 3 even if four documents are required. If the supervisor also treats clients, proposed AC is 4. Refer uncertain duties under [08](#rfi-08).
 
-**Questions** — What Texas authorization must be documented at application for each role? Which evidence and verification sources are acceptable? How should reviewers distinguish a current credential with unresolved Texas practice authority from a credential confirmed invalid? Does either situation require a discrepancy notice?
+#### Management determination
 
-#### Workbook decisions
+**Open.** Confirm role-specific treatment for AC, AD, AE and AM and the application-stage documentation standard. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
-- AE currently offers Current, Expired, No results and N/A. Confirm how to record a missing registry, pending equivalency review and multiple provider outcomes without inventing new workbook values.
-- Consider recording document type, credential fit, verification result and reviewer action separately in the supplemental worksheet.
-- Future clarification, outside the six observed cases — Which date controls if an expired document and current registry result disagree? Is an updated copy necessary?
-
-*References — FY28 RFA §§4.14(g) and 5.5(f), Annex B, Appendix 3, printed pp. 3–6, and Master AD, AE and AM header guidance.*
+# Decision 3 · How should we calculate the invalid credential threshold?
 
 ## RFI 06
 
-### How should reviewers calculate the 50% invalid credential threshold in AM?
+### Which submissions count toward 50%?
 
-**Open for a decision.** FY28 RFA §5.5(f) sets the threshold at 50% or more. The method below is a proposal for discussion. We have not established how reviewers currently calculate AM. Keep automation in demonstration mode until the counting rules are confirmed.
+#### Governing requirements
 
-#### Five decisions
+FY28 RFA §5.5(f), p. 15, sets the threshold at **50% or more**. Section 4.14(g) addresses required documentation. The counting and timing questions below remain open.
+
+#### Workbook instructions
+
+AM asks whether the invalid share reaches 50%. Its comment cites §5.5(f) and lists verification resources. It gives no calculation method. AC is a provider count, AD a submission check and AE a verification result.
+
+#### Remaining questions
 
 1. **Counting unit.** Do we count individual providers or distinct applicable credentials? If one provider has both a valid and an expired credential, does a valid credential covering the duty affect the result?
 2. **Inclusion.** Which items in the table belong in the denominator? Which also count as invalid in the numerator?
@@ -249,7 +278,7 @@ Appendix 3, printed p. 3, refers to Texas practice authority. Consider separatel
 4. **Timing.** Which date controls validity? If corrected proof arrives during the five-business-day remedy period, should AM be recalculated? How should we preserve both determinations?
 5. **Documentation.** What exact AM entry should reviewers use when there are no countable submissions or validity remains unresolved? Where should reviewers record their calculation?
 
-#### Proposed method for discussion
+#### Proposed reviewer approach
 
 Divide confirmed invalid applicable credentials by all countable applicable credentials submitted, including those confirmed invalid. Compare the unrounded fraction with 50%. Do not automatically use AC as the denominator. Track missing required proof separately in AD.
 
@@ -285,113 +314,9 @@ These comparisons illustrate the effect of different assumptions. They do not es
 
 *References — FY28 RFA §4.14(g), §5.5 and §5.5(f), pp. 14–15. Related questions — [RFI 01](#rfi-01), [RFI 03](#rfi-03), [RFI 05](#rfi-05) and [RFI 07](#rfi-07).*
 
-## RFI 07
+#### Management determination
 
-### Who counts when a team delivers mental health services?
-
-**Open for direction.** When a budget line says “assessments,” what evidence establishes the purpose, who performs the work and whether a credential is required at application? Please confirm the proposed distinctions below before reviewers use them to make findings.
-
-#### 07A — Intake, screening and assessment
-
-**Start with purpose.** Find the duty in the proposed services, staff description and budget detail. Record what the worker does, what decision the activity informs and who interprets the result. Separate the allowability of a cost from the qualifications of the individual performing the work.
-
-| Activity | FY28 source and distinction | Proposed reviewer action |
-|---|---|---|
-| Collecting eligibility documents, identifying needs or scheduling | RFA §3.10(z), p. 10, permits budgeting an employee for intake but does not recognize intake itself as a client service. Annex B, consolidated p. 49, describes intake. | Do not count someone in AC for intake alone. Check for separate treatment duties. |
-| Coordinating referrals and monitoring service needs | RFA §3.10(aa), p. 10, lists case management as a service under unallowable expenses or services. | Separate coordination from any clinical work. Review the cost and duties independently. |
-| Evaluating whether someone fits or would benefit from enrollment | RFA §3.10(bb), p. 10, lists this purpose under unallowable expenses or services. | Flag the specific service or cost for review. Do not treat every evaluation as an enrollment test. |
-| Initial clinical assessment or diagnostic evaluation | Appendix 3 §1(j), printed p. 3, expressly allows these in clinical counseling. Page 4 requires diagnosis and initial treatment planning under Texas licensed mental health professional licensure. | Identify the clinical professional, actual duties and oversight. Check applicable proof under §4.14(g). |
-| Distributing a questionnaire, recording a score, interpreting results or changing treatment | RFA §3.8, p. 8, and Appendix 3, printed pp. 4 and 8, cover pre/post clinical counseling assessments and outcomes. They do not assign every administrative task to a named provider category. | Separate clerical handling from clinical interpretation. Ask which tasks trigger provider reporting or proof. |
-| Regular mental health and depression assessments in the Service Dog Program | Appendix 3, printed p. 7, item 6, requires the organization to ensure assessments occur during participation. | Identify the assessor or referral arrangement. Confirm what must be documented at application versus during performance. Do not presume the trainer is the assessor. |
-
-**Budget cross-check** — RFA §3.10(jj), p. 11, also addresses an 85% allocation limit for certain staff, including intake specialists and case managers. Review that provision separately. It does not define who belongs in AC.
-
-#### 07B — Practice cases for a consistent decision
-
-| Fictional example | What needs a decision? |
-|---|---|
-| A DCS line lists “assessments” with no other detail | Does the narrative establish enrollment screening, clinical evaluation or outcome measurement? If it remains unclear, what specific clarification should we request? See [RFI 02C](#rfi-02c). |
-| A coordinator hands out PHQ-9 forms and enters responses. A counselor interprets them and adjusts the plan. | Proposed AC = 1 if these are the only duties. Does the answer change if the coordinator also scores the form or discusses the result? |
-| One clinician performs both intake and treatment | Count the person once for treatment. How should the reviewer document the separate intake duty and any allocation concerns? |
-| A service dog organization refers assessments to an outside partner | Does the application need named assessors and credentials, an agreement describing the arrangement, or another form of evidence? |
-| An assessment is used both for enrollment and clinical planning | What evidence separates the purposes and costs? Who reviews an allocation that cannot be distinguished? |
-
-#### 07C — Proposed staffing matrix
-
-These are discussion positions. AC measures proposed people under [RFI 01](#rfi-01). AD concerns documents required for individuals. AE records independent verification. The AM counting unit remains open under [RFI 06](#rfi-06).
-
-| Duty | Proposed AC treatment | Credential question |
-|---|---|---|
-| Counselor, supervised associate or LMSW delivering clinical care | Count each proposed provider once | Check the applicable Appendix 3 credential and supervision requirements. |
-| Supervisor overseeing clinical hours only | Track separately | §4.14(g) requires supervisor identification and credential proof for providers working toward clinical hours. Confirm AM treatment. |
-| Supervisor or program director who also treats clients | Count once for treatment | Verify the applicable treatment credential and supervision evidence. |
-| Administrative director, scheduler or support volunteer only | Exclude for these duties alone | Verify actual duties before requesting therapy credentials. |
-| Therapist delivering creative arts, recreation, equine or adventure therapy | Count each provider once | Check the corresponding qualification. See [RFI 04](#rfi-04). |
-| Equine handler, riding instructor, recreation coordinator, assistant or guide | Determine whether the person administers therapy or assists with an activity | Which duties require individual credentials on a multidisciplinary team? |
-| Dog trainer performing training only | Separate from mental health assessors | Check service dog requirements independently from mental health provider proof. |
-| Volunteer, outside contractor or privately funded clinician delivering therapy | Propose inclusion regardless of pay source | Confirm whether §4.14(g) applies to all proposed providers and how to handle unselected contractors. |
-| Explicitly budgeted future hire | Include when the proposed quantity is clear, pending RFI 01 | Do not infer an invalid credential from a vacancy. Evaluate Table B #8 for unnamed grant-funded salary positions. |
-
-**Supervision example** — Three associates accruing clinical hours and one supervisor who only supervises could mean AC = 3 and four required credential documents, assuming one per person. If the supervisor also treats clients, proposed AC = 4. Confirm whether supervisor-only documentation enters AM.
-
-#### Decisions requested
-
-1. Which activities qualify someone as a mental health provider? Where is the line between distributing, scoring, interpreting and acting on a screening tool?
-2. What evidence distinguishes program-fit evaluation from a clinical assessment, particularly when the same encounter serves both purposes?
-3. For service dog assessments, what is required at application, who must be identified and what may be verified after award?
-4. How should AC, AD, AE and AM treat supervisors, volunteers, contracted evaluators, non-grant-funded clinicians and staff with multiple roles?
-5. When duties remain unclear, what should be documented internally, what warrants a question to the applicant and what constitutes a formal deficiency?
-
-**Suggested note** — “The budget lists assessments under [line]. The narrative describes [purpose]. [Role] collects information and [role] interprets it. The record establishes [fact]. The remaining question is [specific gap]. Budget review and credential review recorded separately.”
-
-*Source map — FY28 RFA §§3.8, 3.10(z)–(bb), 3.10(jj), 4.14(g), 5.5(f) and 5.5(j). Annex B intake definition, consolidated p. 49. Appendix 3, printed pp. 3–8, consolidated pp. 77–82.*
-
-## RFI 08
-
-### When should reviewers document, escalate or contact an applicant?
-
-**Open for direction.** How do we give applicants with materially similar deficiencies the same opportunity to respond while allowing reviewers to account for differences in the evidence?
-
-**Governing baseline** — Under FY28 RFA §5.5, TVC contacts applicants about identified deficiencies that could render an application ineligible and provides five business days from notification to respond and resolve them. Under §5.2, the Executive Director makes the final ineligibility determination. The proposed workflow below does not create a separate remedy period or authorize informal corrections.
-
-#### Before contacting an applicant
-
-1. Which specific requirement applies?
-2. What did the applicant submit? Cite the field, attachment or budget line in the approved case record.
-3. What exactly is missing, insufficient or contradictory?
-4. Could the issue make the application ineligible? Is it instead a risk to record or a policy question to resolve internally?
-5. Would another applicant with the same material facts receive the same request, deadline and opportunity to respond? Check the [shared decision log](DECISIONS.md). Document the relevant difference if treatment varies.
-
-#### Proposed actions for discussion
-
-| Action | When it may fit | Example and record |
-|---|---|---|
-| Document and proceed | The record establishes compliance or no applicable omission. | Three assigned therapists have matching proof. Two unrelated files are explained. Note the reconciliation. |
-| Escalate internally | The question concerns how to interpret a rule or verify an unfamiliar credential. | Record the issuer, checks completed and decision needed. A failed lookup alone does not establish invalidity. |
-| Seek clarification only if authorized | A fact remains unclear after reviewing the application, and the approved process permits a question. | A DCS counseling line gives session totals but no staffing details. Confirm the authorized channel and timing before contact. |
-| Use the formal deficiency process | A specific deficiency could render the application ineligible. | An identified provider lacks required proof, including a screenshot in place of the required credential. Cite the requirement, identify the missing item and follow §5.5. |
-
-**Case boundary** — In the example previously discussed, one explicitly TBH counselor did not warrant a credential email. Record the staffing facts and assess Risk #8 separately. Do not generalize that result to unnamed roles without evidence of vacancy. See [RFI 01](#rfi-01) and [RFI 02](#rfi-02).
-
-#### Fairness example
-
-Two applicants each submit a screenshot in place of a required license. One receives an informal call and submits the license before formal notification. The other receives a formal notice immediately. How should staff handle the first contact so neither applicant receives an extra correction opportunity or a shorter response period?
-
-#### Seven decisions requested
-
-1. What facts establish a potentially disqualifying deficiency, and who approves notification?
-2. May staff contact an applicant outside the formal five-business-day process? If so, for which facts, by what channel and with what documentation?
-3. If a clarification leads to new documents or a correction, does that contact count as notification? Which event starts the clock, and which calendar controls the deadline?
-4. Which ambiguous determinations need supervisory review before contact? Who handles urgent referrals?
-5. When guidance changes, should earlier materially similar applications be reassessed? Who identifies them and records the result?
-6. Can the team use the [shared decision log](DECISIONS.md) for confirmed guidance? Who approves entries, updates the guide and communicates changes?
-7. What minimum note should reviewers keep when they investigate a potential deficiency and decide no notice is warranted?
-
-#### Minimum record proposed for the approved case system
-
-Record the source, observed facts, applicable provision, decision and reason, reviewer, date and any decision-log ID. If contact occurs, add the channel, timestamp, requested remedy, verified due date, response, corrected evidence and disposition. If no contact is warranted, explain what resolved the concern. Escalate promptly. An internal question does not pause an existing deadline.
-
-*References — FY28 RFA §§5.1–5.5, pp. 14–16, §4.14(g) and Table B, p. 17.*
+**Open.** Keep automation in demonstration mode until management confirms the unit, numerator, denominator, controlling date and treatment of corrected evidence. [Decision log](DECISIONS.md) · [Back to the agenda](#start-the-meeting-here)
 
 ## Decision record
 
